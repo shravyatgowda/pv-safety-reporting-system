@@ -1,0 +1,1615 @@
+case_id,receipt_date,report_type,reporter_type,reporter_country,patient_age,patient_sex,outcome,seriousness,is_fatal_or_life_threatening,narrative,product_id
+SYN-2025-00001,2025-11-24,study,HCP,BR,56,M,not recovered,serious,1,Synthetic narrative for SYN-2025-00001.,1
+SYN-2025-00002,2025-04-23,spontaneous,other,FR,45,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00002.,2
+SYN-2025-00003,2025-02-17,spontaneous,other,FR,70,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00003.,4
+SYN-2025-00004,2025-11-13,study,HCP,GB,39,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00004.,2
+SYN-2025-00005,2025-07-09,study,HCP,BR,83,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00005.,5
+SYN-2025-00006,2025-07-14,literature,HCP,US,6,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00006.,4
+SYN-2025-00007,2025-10-18,study,consumer,US,35,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00007.,2
+SYN-2025-00008,2025-07-24,spontaneous,HCP,US,82,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00008.,6
+SYN-2025-00009,2025-07-15,spontaneous,other,JP,16,F,fatal,serious,0,Synthetic narrative for SYN-2025-00009.,6
+SYN-2025-00010,2025-09-14,study,HCP,US,49,,recovering,non-serious,0,Synthetic narrative for SYN-2025-00010.,5
+SYN-2025-00011,2025-02-27,spontaneous,HCP,JP,64,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00011.,5
+SYN-2025-00012,2025-10-04,literature,consumer,BR,59,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00012.,2
+SYN-2025-00013,2025-04-23,spontaneous,other,US,37,F,unknown,serious,1,Synthetic narrative for SYN-2025-00013.,2
+SYN-2025-00014,2025-08-31,literature,consumer,FR,8,M,recovered,serious,0,Synthetic narrative for SYN-2025-00014.,1
+SYN-2025-00015,2025-08-25,study,HCP,IN,85,M,fatal,non-serious,0,Synthetic narrative for SYN-2025-00015.,1
+SYN-2025-00016,2025-09-06,spontaneous,consumer,DE,60,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00016.,4
+SYN-2025-00017,2025-04-08,study,consumer,IN,8,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00017.,5
+SYN-2025-00018,2025-09-18,spontaneous,consumer,IN,74,M,recovered,serious,0,Synthetic narrative for SYN-2025-00018.,5
+SYN-2025-00019,2025-05-14,literature,consumer,GB,,M,recovered,serious,1,Synthetic narrative for SYN-2025-00019.,4
+SYN-2025-00020,2025-02-05,study,consumer,BR,85,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00020.,6
+SYN-2025-00021,2025-05-20,study,consumer,BR,64,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00021.,1
+SYN-2025-00022,2025-01-23,study,consumer,BR,92,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00022.,5
+SYN-2025-00023,2025-03-18,spontaneous,HCP,DE,48,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00023.,3
+SYN-2025-00024,2025-02-22,spontaneous,HCP,GB,22,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00024.,4
+SYN-2025-00025,2025-06-20,literature,HCP,GB,91,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00025.,4
+SYN-2025-00026,2025-06-06,literature,consumer,JP,67,F,recovered,serious,1,Synthetic narrative for SYN-2025-00026.,6
+SYN-2025-00027,2025-06-26,literature,other,US,34,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00027.,6
+SYN-2025-00028,2025-08-09,study,HCP,JP,40,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00028.,6
+SYN-2025-00029,2025-06-01,study,other,US,80,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00029.,4
+SYN-2025-00030,2025-05-27,literature,consumer,JP,29,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00030.,6
+SYN-2025-00031,2025-09-21,spontaneous,other,DE,30,M,unknown,serious,,Synthetic narrative for SYN-2025-00031.,2
+SYN-2025-00032,2025-09-11,spontaneous,consumer,US,24,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00032.,1
+SYN-2025-00033,2025-08-22,literature,other,GB,66,F,recovering,serious,0,Synthetic narrative for SYN-2025-00033.,5
+SYN-2025-00034,2025-11-23,spontaneous,consumer,DE,42,M,recovered,serious,1,Synthetic narrative for SYN-2025-00034.,2
+SYN-2025-00035,2025-07-28,study,other,IN,75,F,recovered,serious,1,Synthetic narrative for SYN-2025-00035.,4
+SYN-2025-00036,2025-10-03,literature,HCP,FR,45,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00036.,6
+SYN-2025-00037,2025-10-31,literature,HCP,IN,35,F,recovered,serious,0,Synthetic narrative for SYN-2025-00037.,3
+SYN-2025-00038,2025-05-10,spontaneous,other,IN,85,M,unknown,serious,0,Synthetic narrative for SYN-2025-00038.,1
+SYN-2025-00039,2025-08-27,study,HCP,GB,22,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00039.,1
+SYN-2025-00040,2025-04-12,literature,other,BR,17,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00040.,3
+SYN-2025-00041,2025-07-09,literature,HCP,FR,48,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00041.,6
+SYN-2025-00042,2025-09-25,study,consumer,DE,,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00042.,3
+SYN-2025-00043,2025-04-04,study,other,DE,73,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00043.,5
+SYN-2025-00044,2025-07-28,literature,consumer,GB,4,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00044.,3
+SYN-2025-00045,2025-05-05,literature,consumer,JP,72,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00045.,3
+SYN-2025-00046,2025-05-09,spontaneous,HCP,US,63,F,recovering,serious,1,Synthetic narrative for SYN-2025-00046.,6
+SYN-2025-00047,2025-06-04,spontaneous,other,GB,64,M,fatal,serious,1,Synthetic narrative for SYN-2025-00047.,1
+SYN-2025-00048,2025-05-10,spontaneous,other,DE,12,M,fatal,serious,1,Synthetic narrative for SYN-2025-00048.,1
+SYN-2025-00049,2025-10-19,spontaneous,other,US,35,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00049.,2
+SYN-2025-00050,2025-02-08,literature,HCP,US,38,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00050.,6
+SYN-2025-00051,2025-04-30,study,HCP,DE,20,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00051.,1
+SYN-2025-00052,2025-06-05,literature,other,DE,79,F,recovering,serious,0,Synthetic narrative for SYN-2025-00052.,1
+SYN-2025-00053,2025-08-29,study,consumer,IN,62,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00053.,4
+SYN-2025-00054,2025-02-23,literature,other,IN,60,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00054.,3
+SYN-2025-00055,2025-10-05,literature,other,FR,8,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00055.,3
+SYN-2025-00056,2025-08-13,study,HCP,DE,72,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00056.,5
+SYN-2025-00057,2025-09-18,literature,HCP,BR,67,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00057.,1
+SYN-2025-00058,2025-05-25,study,consumer,DE,44,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00058.,4
+SYN-2025-00059,2025-07-30,study,other,US,65,M,recovered,serious,,Synthetic narrative for SYN-2025-00059.,2
+SYN-2025-00060,2025-01-08,literature,consumer,BR,90,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00060.,6
+SYN-2025-00061,2025-11-17,spontaneous,other,IN,57,M,recovering,serious,1,Synthetic narrative for SYN-2025-00061.,6
+SYN-2025-00062,2025-08-09,spontaneous,HCP,BR,50,M,recovered,serious,0,Synthetic narrative for SYN-2025-00062.,4
+SYN-2025-00063,2025-08-27,study,consumer,JP,56,F,recovered,serious,0,Synthetic narrative for SYN-2025-00063.,4
+SYN-2025-00064,2025-01-12,study,HCP,BR,65,F,fatal,serious,0,Synthetic narrative for SYN-2025-00064.,2
+SYN-2025-00065,2025-10-24,study,consumer,US,27,M,recovered,serious,0,Synthetic narrative for SYN-2025-00065.,5
+SYN-2025-00066,2025-06-23,study,other,FR,73,,fatal,serious,0,Synthetic narrative for SYN-2025-00066.,1
+SYN-2025-00067,2025-11-23,study,consumer,BR,30,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00067.,6
+SYN-2025-00068,2025-09-10,literature,consumer,JP,91,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00068.,5
+SYN-2025-00069,2025-02-20,study,consumer,US,58,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00069.,2
+SYN-2025-00070,2025-07-23,spontaneous,other,US,84,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00070.,1
+SYN-2025-00071,2025-10-17,literature,HCP,GB,78,M,fatal,serious,1,Synthetic narrative for SYN-2025-00071.,3
+SYN-2025-00072,2025-03-09,literature,HCP,US,55,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00072.,6
+SYN-2025-00073,2025-07-05,study,HCP,JP,86,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00073.,4
+SYN-2025-00074,2025-07-25,spontaneous,HCP,DE,79,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00074.,1
+SYN-2025-00075,2025-11-21,literature,other,BR,57,M,recovering,serious,0,Synthetic narrative for SYN-2025-00075.,6
+SYN-2025-00076,2025-07-24,literature,consumer,US,89,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00076.,1
+SYN-2025-00077,2025-08-10,study,consumer,JP,17,F,recovered,serious,1,Synthetic narrative for SYN-2025-00077.,3
+SYN-2025-00078,2025-03-21,spontaneous,consumer,BR,30,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00078.,5
+SYN-2025-00079,2025-05-20,spontaneous,other,JP,53,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00079.,2
+SYN-2025-00080,2025-08-03,study,other,IN,8,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00080.,2
+SYN-2025-00081,2025-02-11,literature,consumer,US,67,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00081.,3
+SYN-2025-00082,2025-10-31,study,HCP,IN,28,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00082.,2
+SYN-2025-00083,2025-06-17,study,HCP,BR,73,F,recovered,serious,0,Synthetic narrative for SYN-2025-00083.,1
+SYN-2025-00084,2025-10-21,spontaneous,consumer,US,81,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00084.,6
+SYN-2025-00085,2025-02-24,literature,other,DE,30,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00085.,2
+SYN-2025-00086,2025-09-19,study,HCP,US,15,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00086.,3
+SYN-2025-00087,2025-03-20,literature,consumer,GB,74,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00087.,6
+SYN-2025-00088,2025-10-30,literature,consumer,IN,84,M,recovered,serious,0,Synthetic narrative for SYN-2025-00088.,5
+SYN-2025-00089,2025-08-19,study,HCP,IN,59,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00089.,3
+SYN-2025-00090,2025-09-26,literature,consumer,GB,45,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00090.,6
+SYN-2025-00091,2025-02-18,study,other,GB,21,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00091.,1
+SYN-2025-00092,2025-06-08,study,consumer,JP,44,M,recovered,serious,0,Synthetic narrative for SYN-2025-00092.,6
+SYN-2025-00093,2025-04-09,spontaneous,other,GB,71,M,recovered,serious,0,Synthetic narrative for SYN-2025-00093.,6
+SYN-2025-00094,2025-08-13,literature,other,DE,59,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00094.,5
+SYN-2025-00095,2025-04-10,literature,consumer,BR,69,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00095.,2
+SYN-2025-00096,2025-01-27,study,HCP,DE,12,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00096.,3
+SYN-2025-00097,2025-02-16,literature,HCP,FR,12,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00097.,2
+SYN-2025-00098,2025-03-13,spontaneous,HCP,BR,79,F,recovered,serious,0,Synthetic narrative for SYN-2025-00098.,1
+SYN-2025-00099,2025-02-26,study,HCP,DE,56,M,recovering,serious,0,Synthetic narrative for SYN-2025-00099.,5
+SYN-2025-00100,2025-09-27,study,consumer,DE,34,M,recovering,serious,0,Synthetic narrative for SYN-2025-00100.,3
+SYN-2025-00101,2025-03-10,study,consumer,JP,63,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00101.,2
+SYN-2025-00102,2025-06-11,spontaneous,other,DE,36,M,fatal,serious,1,Synthetic narrative for SYN-2025-00102.,3
+SYN-2025-00103,2025-08-06,literature,consumer,IN,12,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00103.,6
+SYN-2025-00104,2025-11-05,literature,other,FR,37,M,fatal,serious,1,Synthetic narrative for SYN-2025-00104.,1
+SYN-2025-00105,2025-03-06,study,HCP,BR,21,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00105.,3
+SYN-2025-00106,2025-10-21,spontaneous,HCP,IN,25,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00106.,5
+SYN-2025-00107,2025-05-14,literature,HCP,IN,19,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00107.,4
+SYN-2025-00108,2025-02-03,study,other,JP,83,M,fatal,non-serious,0,Synthetic narrative for SYN-2025-00108.,3
+SYN-2025-00109,2025-04-13,study,HCP,BR,13,M,recovered,serious,0,Synthetic narrative for SYN-2025-00109.,3
+SYN-2025-00110,2025-08-27,study,other,US,18,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00110.,5
+SYN-2025-00111,2025-03-24,literature,HCP,DE,27,F,recovering,serious,0,Synthetic narrative for SYN-2025-00111.,2
+SYN-2025-00112,2025-03-29,spontaneous,HCP,IN,84,F,recovered,serious,0,Synthetic narrative for SYN-2025-00112.,6
+SYN-2025-00113,2025-05-06,spontaneous,HCP,FR,55,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00113.,4
+SYN-2025-00114,2025-06-13,study,HCP,DE,32,F,recovered,serious,0,Synthetic narrative for SYN-2025-00114.,1
+SYN-2025-00115,2025-05-08,spontaneous,consumer,BR,61,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00115.,3
+SYN-2025-00116,2025-01-26,literature,consumer,BR,3,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00116.,4
+SYN-2025-00117,2025-07-07,spontaneous,consumer,BR,38,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00117.,4
+SYN-2025-00118,2025-02-19,spontaneous,HCP,BR,67,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00118.,5
+SYN-2025-00119,2025-03-12,literature,other,DE,22,F,recovering,serious,0,Synthetic narrative for SYN-2025-00119.,5
+SYN-2025-00120,2025-06-19,study,other,IN,,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00120.,3
+SYN-2025-00121,2025-09-26,study,HCP,IN,75,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00121.,2
+SYN-2025-00122,2025-08-03,literature,other,JP,9,M,recovering,serious,0,Synthetic narrative for SYN-2025-00122.,5
+SYN-2025-00123,2025-08-24,study,other,DE,80,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00123.,2
+SYN-2025-00124,2025-06-12,spontaneous,other,JP,71,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00124.,4
+SYN-2025-00125,2025-01-22,study,consumer,US,27,F,recovering,serious,0,Synthetic narrative for SYN-2025-00125.,5
+SYN-2025-00126,2025-09-29,study,consumer,,89,M,recovered,serious,0,Synthetic narrative for SYN-2025-00126.,1
+SYN-2025-00127,2025-04-13,spontaneous,other,BR,31,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00127.,2
+SYN-2025-00128,2025-05-29,literature,consumer,FR,84,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00128.,2
+SYN-2025-00129,2025-03-25,literature,consumer,BR,88,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00129.,2
+SYN-2025-00130,2025-07-25,literature,HCP,FR,36,F,recovered,serious,0,Synthetic narrative for SYN-2025-00130.,3
+SYN-2025-00131,2025-09-15,spontaneous,HCP,US,63,M,recovered,serious,0,Synthetic narrative for SYN-2025-00131.,4
+SYN-2025-00132,2025-09-28,study,HCP,BR,70,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00132.,2
+SYN-2025-00133,2025-03-09,literature,other,IN,52,F,recovering,serious,0,Synthetic narrative for SYN-2025-00133.,1
+SYN-2025-00134,2025-02-05,study,other,FR,49,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00134.,4
+SYN-2025-00135,2025-01-02,spontaneous,HCP,FR,46,M,recovering,serious,0,Synthetic narrative for SYN-2025-00135.,3
+SYN-2025-00136,2025-11-03,spontaneous,other,US,9,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00136.,5
+SYN-2025-00137,2025-11-03,study,other,US,54,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00137.,3
+SYN-2025-00138,2025-06-26,literature,HCP,GB,70,F,recovered,serious,0,Synthetic narrative for SYN-2025-00138.,2
+SYN-2025-00139,2025-04-15,spontaneous,other,JP,26,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00139.,3
+SYN-2025-00140,2025-04-07,literature,consumer,IN,29,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00140.,6
+SYN-2025-00141,2025-05-03,literature,consumer,DE,48,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00141.,4
+SYN-2025-00142,2025-04-15,study,HCP,IN,,F,fatal,serious,0,Synthetic narrative for SYN-2025-00142.,3
+SYN-2025-00143,2025-10-09,study,other,JP,64,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00143.,2
+SYN-2025-00144,2025-10-05,spontaneous,HCP,FR,19,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00144.,1
+SYN-2025-00145,2025-01-07,study,other,FR,24,M,recovered,serious,0,Synthetic narrative for SYN-2025-00145.,1
+SYN-2025-00146,2025-05-17,spontaneous,other,US,40,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00146.,6
+SYN-2025-00147,2025-09-01,literature,other,GB,44,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00147.,5
+SYN-2025-00148,2025-10-18,literature,other,BR,86,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00148.,2
+SYN-2025-00149,2025-10-28,study,HCP,BR,51,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00149.,4
+SYN-2025-00150,2025-06-27,study,other,BR,52,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00150.,1
+SYN-2025-00151,2025-04-27,study,consumer,IN,81,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00151.,2
+SYN-2025-00152,2025-03-20,literature,HCP,IN,2,F,recovered,serious,0,Synthetic narrative for SYN-2025-00152.,4
+SYN-2025-00153,2025-02-22,literature,consumer,IN,39,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00153.,4
+SYN-2025-00154,2025-09-24,literature,consumer,US,10,M,recovered,serious,0,Synthetic narrative for SYN-2025-00154.,4
+SYN-2025-00155,2025-11-17,literature,HCP,FR,44,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00155.,3
+SYN-2025-00156,2025-11-01,literature,consumer,US,52,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00156.,3
+SYN-2025-00157,2025-07-12,spontaneous,other,BR,25,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00157.,6
+SYN-2025-00158,2025-05-30,literature,HCP,DE,86,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00158.,6
+SYN-2025-00159,2025-07-25,study,other,JP,12,M,unknown,serious,1,Synthetic narrative for SYN-2025-00159.,2
+SYN-2025-00160,2025-06-19,study,other,BR,76,M,recovered,serious,0,Synthetic narrative for SYN-2025-00160.,4
+SYN-2025-00161,2025-03-14,literature,consumer,FR,14,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00161.,6
+SYN-2025-00162,2025-06-03,study,HCP,JP,33,M,recovering,serious,0,Synthetic narrative for SYN-2025-00162.,5
+SYN-2025-00163,2025-11-19,study,other,US,59,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00163.,4
+SYN-2025-00164,2025-05-23,spontaneous,consumer,DE,27,,fatal,serious,0,Synthetic narrative for SYN-2025-00164.,1
+SYN-2025-00165,2025-11-13,study,other,IN,88,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00165.,3
+SYN-2025-00166,2025-03-01,study,consumer,FR,25,F,recovering,serious,0,Synthetic narrative for SYN-2025-00166.,6
+SYN-2025-00167,2025-08-19,spontaneous,consumer,BR,66,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00167.,4
+SYN-2025-00168,2025-08-16,spontaneous,consumer,IN,37,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00168.,5
+SYN-2025-00169,2025-10-17,study,consumer,BR,7,F,recovered,serious,0,Synthetic narrative for SYN-2025-00169.,5
+SYN-2025-00170,2025-08-13,study,consumer,,92,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00170.,2
+SYN-2025-00171,2025-06-29,study,consumer,DE,75,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00171.,5
+SYN-2025-00172,2025-01-31,study,consumer,FR,20,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00172.,6
+SYN-2025-00173,2025-06-17,study,consumer,GB,10,F,recovering,serious,0,Synthetic narrative for SYN-2025-00173.,2
+SYN-2025-00174,2025-10-17,study,consumer,IN,17,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00174.,4
+SYN-2025-00175,2025-06-04,spontaneous,consumer,JP,85,M,recovered,serious,0,Synthetic narrative for SYN-2025-00175.,1
+SYN-2025-00176,2025-02-18,literature,HCP,IN,91,F,recovering,serious,0,Synthetic narrative for SYN-2025-00176.,1
+SYN-2025-00177,2025-02-22,spontaneous,other,JP,20,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00177.,5
+SYN-2025-00178,2025-11-18,spontaneous,HCP,US,17,F,fatal,non-serious,0,Synthetic narrative for SYN-2025-00178.,3
+SYN-2025-00179,2025-02-13,study,HCP,GB,86,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00179.,2
+SYN-2025-00180,2025-07-20,spontaneous,consumer,FR,16,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00180.,4
+SYN-2025-00181,2025-01-07,literature,other,JP,24,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00181.,1
+SYN-2025-00182,2025-05-27,study,other,BR,80,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00182.,3
+SYN-2025-00183,2025-09-19,study,other,IN,41,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00183.,6
+SYN-2025-00184,2025-01-07,study,consumer,US,49,M,recovering,serious,0,Synthetic narrative for SYN-2025-00184.,6
+SYN-2025-00185,2025-09-12,spontaneous,consumer,US,34,M,fatal,serious,0,Synthetic narrative for SYN-2025-00185.,5
+SYN-2025-00186,2025-05-06,spontaneous,other,GB,85,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00186.,2
+SYN-2025-00187,2025-06-13,study,HCP,US,30,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00187.,4
+SYN-2025-00188,2025-06-09,literature,other,BR,33,F,recovered,serious,0,Synthetic narrative for SYN-2025-00188.,3
+SYN-2025-00189,2025-03-19,study,other,IN,44,M,recovering,serious,0,Synthetic narrative for SYN-2025-00189.,6
+SYN-2025-00190,2025-03-14,study,consumer,JP,49,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00190.,6
+SYN-2025-00191,2025-10-31,literature,consumer,GB,,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00191.,6
+SYN-2025-00192,2025-05-20,spontaneous,HCP,IN,23,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00192.,4
+SYN-2025-00193,2025-08-26,literature,other,JP,79,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00193.,2
+SYN-2025-00194,2025-06-03,literature,other,JP,72,M,recovered,serious,0,Synthetic narrative for SYN-2025-00194.,1
+SYN-2025-00195,2025-03-08,study,HCP,BR,77,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00195.,1
+SYN-2025-00196,2025-11-27,literature,HCP,IN,61,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00196.,2
+SYN-2025-00197,2025-03-30,spontaneous,HCP,BR,81,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00197.,6
+SYN-2025-00198,2025-10-09,spontaneous,other,GB,69,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00198.,6
+SYN-2025-00199,2025-07-03,literature,HCP,IN,42,M,recovered,serious,0,Synthetic narrative for SYN-2025-00199.,1
+SYN-2025-00200,2025-03-23,study,HCP,GB,30,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00200.,3
+SYN-2025-00201,2025-10-31,study,consumer,BR,74,M,recovered,serious,0,Synthetic narrative for SYN-2025-00201.,5
+SYN-2025-00202,2025-04-30,study,HCP,GB,18,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00202.,6
+SYN-2025-00203,2025-01-12,literature,HCP,DE,92,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00203.,5
+SYN-2025-00204,2025-06-15,study,consumer,JP,42,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00204.,6
+SYN-2025-00205,2025-10-29,spontaneous,other,IN,91,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00205.,5
+SYN-2025-00206,2025-10-17,literature,HCP,JP,13,F,recovered,serious,0,Synthetic narrative for SYN-2025-00206.,4
+SYN-2025-00207,2025-01-01,literature,consumer,DE,71,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00207.,1
+SYN-2025-00208,2025-08-20,spontaneous,HCP,DE,23,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00208.,2
+SYN-2025-00209,2025-11-01,spontaneous,HCP,IN,44,M,unknown,serious,0,Synthetic narrative for SYN-2025-00209.,2
+SYN-2025-00210,2025-07-04,study,consumer,US,14,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00210.,2
+SYN-2025-00211,2025-08-31,literature,HCP,JP,71,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00211.,2
+SYN-2025-00212,2025-05-15,spontaneous,HCP,GB,91,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00212.,1
+SYN-2025-00213,2025-04-27,study,other,GB,62,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00213.,4
+SYN-2025-00214,2025-01-18,spontaneous,consumer,US,23,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00214.,2
+SYN-2025-00215,2025-02-10,study,HCP,IN,51,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00215.,5
+SYN-2025-00216,2025-08-01,spontaneous,HCP,BR,14,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00216.,5
+SYN-2025-00217,2025-07-16,study,other,FR,6,F,recovered,serious,1,Synthetic narrative for SYN-2025-00217.,3
+SYN-2025-00218,2025-02-20,literature,consumer,JP,55,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00218.,2
+SYN-2025-00219,2025-06-09,study,HCP,US,26,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00219.,1
+SYN-2025-00220,2025-04-12,spontaneous,HCP,DE,64,F,recovered,serious,0,Synthetic narrative for SYN-2025-00220.,2
+SYN-2025-00221,2025-05-26,spontaneous,HCP,JP,30,M,recovering,serious,0,Synthetic narrative for SYN-2025-00221.,3
+SYN-2025-00222,2025-04-25,literature,consumer,FR,46,F,not recovered,non-serious,,Synthetic narrative for SYN-2025-00222.,3
+SYN-2025-00223,2025-09-24,study,consumer,BR,84,F,recovering,serious,0,Synthetic narrative for SYN-2025-00223.,3
+SYN-2025-00224,2025-04-07,study,consumer,JP,42,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00224.,6
+SYN-2025-00225,2025-05-13,spontaneous,consumer,JP,30,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00225.,6
+SYN-2025-00226,2025-02-19,spontaneous,other,DE,85,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00226.,2
+SYN-2025-00227,2025-07-10,spontaneous,other,BR,76,,recovered,non-serious,0,Synthetic narrative for SYN-2025-00227.,4
+SYN-2025-00228,2025-07-15,spontaneous,HCP,DE,54,F,fatal,serious,0,Synthetic narrative for SYN-2025-00228.,2
+SYN-2025-00229,2025-11-21,spontaneous,consumer,GB,13,M,recovered,serious,0,Synthetic narrative for SYN-2025-00229.,5
+SYN-2025-00230,2025-10-01,study,HCP,IN,88,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00230.,6
+SYN-2025-00231,2025-06-26,spontaneous,HCP,GB,7,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00231.,3
+SYN-2025-00232,2025-03-10,literature,HCP,US,30,M,unknown,serious,1,Synthetic narrative for SYN-2025-00232.,2
+SYN-2025-00233,2025-11-24,spontaneous,other,GB,4,M,recovered,serious,0,Synthetic narrative for SYN-2025-00233.,6
+SYN-2025-00234,2025-04-16,study,other,DE,81,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00234.,4
+SYN-2025-00235,2025-04-12,literature,other,FR,39,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00235.,1
+SYN-2025-00236,2025-09-04,spontaneous,other,JP,65,M,recovered,serious,0,Synthetic narrative for SYN-2025-00236.,1
+SYN-2025-00237,2025-08-22,literature,consumer,GB,88,F,fatal,serious,0,Synthetic narrative for SYN-2025-00237.,4
+SYN-2025-00238,2025-07-10,literature,consumer,JP,63,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00238.,6
+SYN-2025-00239,2025-08-02,spontaneous,other,GB,18,F,fatal,serious,1,Synthetic narrative for SYN-2025-00239.,4
+SYN-2025-00240,2025-06-23,spontaneous,consumer,DE,86,F,recovering,serious,0,Synthetic narrative for SYN-2025-00240.,2
+SYN-2025-00241,2025-09-11,study,other,FR,53,M,recovered,serious,1,Synthetic narrative for SYN-2025-00241.,1
+SYN-2025-00242,2025-02-22,spontaneous,other,BR,83,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00242.,5
+SYN-2025-00243,2025-08-22,study,other,FR,86,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00243.,6
+SYN-2025-00244,2025-09-25,spontaneous,other,JP,54,M,recovered,serious,0,Synthetic narrative for SYN-2025-00244.,3
+SYN-2025-00245,2025-04-08,study,other,IN,59,F,recovering,serious,0,Synthetic narrative for SYN-2025-00245.,6
+SYN-2025-00246,2025-10-24,study,consumer,BR,51,F,recovering,serious,0,Synthetic narrative for SYN-2025-00246.,5
+SYN-2025-00247,2025-03-12,study,consumer,JP,72,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00247.,2
+SYN-2025-00248,2025-06-26,spontaneous,consumer,BR,63,F,recovered,serious,0,Synthetic narrative for SYN-2025-00248.,6
+SYN-2025-00249,2025-05-27,study,HCP,DE,59,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00249.,5
+SYN-2025-00250,2025-09-19,study,consumer,BR,8,M,fatal,serious,1,Synthetic narrative for SYN-2025-00250.,6
+SYN-2025-00251,2025-04-10,spontaneous,other,BR,17,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00251.,1
+SYN-2025-00252,2025-05-16,literature,other,US,7,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00252.,3
+SYN-2025-00253,2025-11-12,study,consumer,BR,30,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00253.,5
+SYN-2025-00254,2025-06-28,literature,HCP,GB,81,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00254.,5
+SYN-2025-00255,2025-06-27,spontaneous,other,DE,50,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00255.,4
+SYN-2025-00256,2025-09-22,study,HCP,DE,67,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00256.,1
+SYN-2025-00257,2025-11-19,study,other,GB,57,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00257.,6
+SYN-2025-00258,2025-02-07,spontaneous,consumer,FR,51,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00258.,6
+SYN-2025-00259,2025-01-09,study,HCP,GB,76,,recovering,non-serious,0,Synthetic narrative for SYN-2025-00259.,6
+SYN-2025-00260,2025-02-24,literature,consumer,FR,86,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00260.,4
+SYN-2025-00261,2025-07-20,study,other,DE,3,M,recovering,serious,0,Synthetic narrative for SYN-2025-00261.,1
+SYN-2025-00262,2025-04-19,spontaneous,HCP,BR,34,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00262.,1
+SYN-2025-00263,2025-08-25,spontaneous,HCP,JP,76,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00263.,3
+SYN-2025-00264,2025-05-01,literature,consumer,DE,80,F,recovered,serious,0,Synthetic narrative for SYN-2025-00264.,6
+SYN-2025-00265,2025-03-28,study,consumer,DE,48,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00265.,6
+SYN-2025-00266,2025-08-17,study,other,IN,37,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00266.,5
+SYN-2025-00267,2025-11-17,study,HCP,GB,76,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00267.,5
+SYN-2025-00268,2025-05-14,spontaneous,other,JP,39,M,recovered,serious,0,Synthetic narrative for SYN-2025-00268.,4
+SYN-2025-00269,2025-09-21,study,HCP,JP,63,F,unknown,serious,0,Synthetic narrative for SYN-2025-00269.,1
+SYN-2025-00270,2025-09-23,spontaneous,HCP,JP,43,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00270.,6
+SYN-2025-00271,2025-07-13,literature,consumer,US,68,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00271.,3
+SYN-2025-00272,2025-11-06,study,other,DE,29,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00272.,2
+SYN-2025-00273,2025-03-02,literature,consumer,US,77,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00273.,6
+SYN-2025-00274,2025-10-31,spontaneous,HCP,US,35,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00274.,5
+SYN-2025-00275,2025-05-26,literature,other,US,76,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00275.,5
+SYN-2025-00276,2025-07-13,study,other,FR,21,M,recovering,serious,0,Synthetic narrative for SYN-2025-00276.,2
+SYN-2025-00277,2025-11-05,study,consumer,BR,55,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00277.,1
+SYN-2025-00278,2025-09-04,study,other,IN,56,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00278.,3
+SYN-2025-00279,2025-04-07,spontaneous,consumer,JP,28,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00279.,4
+SYN-2025-00280,2025-08-07,literature,other,FR,28,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00280.,5
+SYN-2025-00281,2025-06-07,spontaneous,other,US,59,M,fatal,serious,1,Synthetic narrative for SYN-2025-00281.,1
+SYN-2025-00282,2025-03-24,spontaneous,consumer,BR,57,M,recovered,serious,0,Synthetic narrative for SYN-2025-00282.,1
+SYN-2025-00283,2025-11-11,spontaneous,other,FR,58,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00283.,2
+SYN-2025-00284,2025-03-22,literature,consumer,BR,27,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00284.,6
+SYN-2025-00285,2025-05-26,study,HCP,FR,53,M,recovered,serious,0,Synthetic narrative for SYN-2025-00285.,3
+SYN-2025-00286,2025-10-03,study,consumer,GB,33,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00286.,4
+SYN-2025-00287,2025-07-15,literature,consumer,DE,,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00287.,6
+SYN-2025-00288,2025-02-17,literature,consumer,DE,29,F,unknown,serious,0,Synthetic narrative for SYN-2025-00288.,2
+SYN-2025-00289,2025-04-16,spontaneous,HCP,IN,88,,recovered,non-serious,0,Synthetic narrative for SYN-2025-00289.,5
+SYN-2025-00290,2025-07-10,literature,consumer,US,67,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00290.,4
+SYN-2025-00291,2025-09-27,spontaneous,consumer,IN,91,F,fatal,serious,1,Synthetic narrative for SYN-2025-00291.,3
+SYN-2025-00292,2025-04-06,literature,consumer,US,65,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00292.,2
+SYN-2025-00293,2025-07-25,study,HCP,GB,14,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00293.,2
+SYN-2025-00294,2025-04-11,literature,HCP,GB,82,F,recovered,serious,0,Synthetic narrative for SYN-2025-00294.,4
+SYN-2025-00295,2025-01-31,literature,other,DE,35,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00295.,3
+SYN-2025-00296,2025-01-11,spontaneous,other,,85,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00296.,3
+SYN-2025-00297,2025-09-19,spontaneous,HCP,JP,45,F,fatal,serious,1,Synthetic narrative for SYN-2025-00297.,6
+SYN-2025-00298,2025-05-30,literature,other,BR,68,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00298.,4
+SYN-2025-00299,2025-05-09,study,HCP,IN,52,M,recovered,serious,1,Synthetic narrative for SYN-2025-00299.,1
+SYN-2025-00300,2025-01-15,literature,consumer,GB,71,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00300.,5
+SYN-2025-00301,2025-10-04,study,consumer,BR,83,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00301.,3
+SYN-2025-00302,2025-08-15,spontaneous,other,GB,19,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00302.,3
+SYN-2025-00303,2025-09-09,spontaneous,other,DE,26,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00303.,5
+SYN-2025-00304,2025-08-05,study,consumer,DE,85,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00304.,4
+SYN-2025-00305,2025-03-11,study,other,FR,26,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00305.,1
+SYN-2025-00306,2025-01-12,literature,other,IN,31,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00306.,2
+SYN-2025-00307,2025-06-25,literature,HCP,GB,20,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00307.,3
+SYN-2025-00308,2025-08-29,spontaneous,other,US,51,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00308.,2
+SYN-2025-00309,2025-02-18,literature,consumer,US,82,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00309.,6
+SYN-2025-00310,2025-09-04,study,HCP,IN,32,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00310.,3
+SYN-2025-00311,2025-10-27,study,consumer,JP,78,M,recovered,serious,0,Synthetic narrative for SYN-2025-00311.,3
+SYN-2025-00312,2025-01-31,spontaneous,consumer,US,42,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00312.,4
+SYN-2025-00313,2025-07-13,study,consumer,BR,39,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00313.,2
+SYN-2025-00314,2025-06-28,study,HCP,IN,69,M,unknown,serious,0,Synthetic narrative for SYN-2025-00314.,4
+SYN-2025-00315,2025-04-05,study,HCP,JP,70,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00315.,2
+SYN-2025-00316,2025-07-29,spontaneous,HCP,US,6,M,recovering,serious,0,Synthetic narrative for SYN-2025-00316.,1
+SYN-2025-00317,2025-09-27,study,other,IN,3,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00317.,6
+SYN-2025-00318,2025-11-24,study,HCP,GB,80,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00318.,5
+SYN-2025-00319,2025-02-09,study,other,US,74,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00319.,5
+SYN-2025-00320,2025-03-27,study,consumer,DE,42,F,recovering,serious,0,Synthetic narrative for SYN-2025-00320.,3
+SYN-2025-00321,2025-07-04,study,HCP,DE,2,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00321.,2
+SYN-2025-00322,2025-03-21,literature,consumer,IN,75,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00322.,5
+SYN-2025-00323,2025-06-16,spontaneous,other,JP,40,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00323.,6
+SYN-2025-00324,2025-08-11,study,other,IN,83,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00324.,1
+SYN-2025-00325,2025-10-04,spontaneous,other,JP,52,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00325.,5
+SYN-2025-00326,2025-08-10,literature,other,JP,8,F,recovered,serious,0,Synthetic narrative for SYN-2025-00326.,3
+SYN-2025-00327,2025-09-04,study,other,US,33,M,recovering,serious,0,Synthetic narrative for SYN-2025-00327.,3
+SYN-2025-00328,2025-08-05,spontaneous,consumer,US,46,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00328.,5
+SYN-2025-00329,2025-04-30,spontaneous,HCP,JP,8,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00329.,5
+SYN-2025-00330,2025-08-30,study,other,GB,,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00330.,5
+SYN-2025-00331,2025-10-26,literature,HCP,FR,85,M,recovered,serious,1,Synthetic narrative for SYN-2025-00331.,1
+SYN-2025-00332,2025-09-18,study,consumer,BR,4,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00332.,2
+SYN-2025-00333,2025-06-30,study,consumer,GB,9,F,unknown,non-serious,,Synthetic narrative for SYN-2025-00333.,4
+SYN-2025-00334,2025-03-19,literature,other,JP,80,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00334.,4
+SYN-2025-00335,2025-06-09,spontaneous,HCP,DE,90,M,recovered,serious,1,Synthetic narrative for SYN-2025-00335.,4
+SYN-2025-00336,2025-07-31,study,other,DE,79,M,fatal,serious,1,Synthetic narrative for SYN-2025-00336.,5
+SYN-2025-00337,2025-04-05,spontaneous,consumer,FR,30,M,recovered,serious,,Synthetic narrative for SYN-2025-00337.,2
+SYN-2025-00338,2025-07-27,study,other,BR,70,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00338.,5
+SYN-2025-00339,2025-10-03,spontaneous,HCP,DE,58,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00339.,3
+SYN-2025-00340,2025-08-26,study,other,US,52,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00340.,3
+SYN-2025-00341,2025-03-05,literature,other,GB,67,M,recovering,serious,0,Synthetic narrative for SYN-2025-00341.,4
+SYN-2025-00342,2025-03-25,literature,consumer,JP,25,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00342.,2
+SYN-2025-00343,2025-09-12,study,consumer,FR,54,F,recovered,serious,0,Synthetic narrative for SYN-2025-00343.,1
+SYN-2025-00344,2025-04-05,spontaneous,other,BR,79,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00344.,3
+SYN-2025-00345,2025-08-02,study,other,GB,73,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00345.,4
+SYN-2025-00346,2025-08-07,literature,consumer,BR,54,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00346.,6
+SYN-2025-00347,2025-11-06,literature,HCP,BR,74,F,recovering,serious,1,Synthetic narrative for SYN-2025-00347.,5
+SYN-2025-00348,2025-04-17,study,HCP,JP,38,F,fatal,serious,1,Synthetic narrative for SYN-2025-00348.,1
+SYN-2025-00349,2025-03-31,literature,HCP,JP,19,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00349.,2
+SYN-2025-00350,2025-07-31,spontaneous,HCP,BR,89,F,recovering,serious,0,Synthetic narrative for SYN-2025-00350.,3
+SYN-2025-00351,2025-06-11,literature,consumer,GB,40,M,fatal,serious,0,Synthetic narrative for SYN-2025-00351.,5
+SYN-2025-00352,2025-09-14,study,consumer,GB,43,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00352.,1
+SYN-2025-00353,2025-01-19,spontaneous,other,GB,78,M,recovered,serious,0,Synthetic narrative for SYN-2025-00353.,3
+SYN-2025-00354,2025-10-23,literature,other,DE,58,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00354.,3
+SYN-2025-00355,2025-10-14,literature,HCP,JP,38,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00355.,2
+SYN-2025-00356,2025-06-23,study,HCP,IN,51,M,recovering,serious,0,Synthetic narrative for SYN-2025-00356.,1
+SYN-2025-00357,2025-11-12,study,other,IN,61,,not recovered,non-serious,,Synthetic narrative for SYN-2025-00357.,1
+SYN-2025-00358,2025-06-08,study,consumer,DE,52,M,recovered,serious,0,Synthetic narrative for SYN-2025-00358.,6
+SYN-2025-00359,2025-05-25,literature,other,JP,11,F,not recovered,serious,1,Synthetic narrative for SYN-2025-00359.,5
+SYN-2025-00360,2025-02-03,literature,other,JP,32,M,recovered,serious,0,Synthetic narrative for SYN-2025-00360.,6
+SYN-2025-00361,2025-08-16,study,consumer,DE,65,M,recovered,serious,0,Synthetic narrative for SYN-2025-00361.,1
+SYN-2025-00362,2025-03-18,spontaneous,HCP,JP,42,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00362.,5
+SYN-2025-00363,2025-06-26,literature,HCP,DE,72,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00363.,1
+SYN-2025-00364,2025-06-12,study,consumer,GB,48,F,fatal,serious,1,Synthetic narrative for SYN-2025-00364.,2
+SYN-2025-00365,2025-03-11,study,other,FR,81,M,fatal,non-serious,0,Synthetic narrative for SYN-2025-00365.,4
+SYN-2025-00366,2025-08-19,study,consumer,GB,32,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00366.,4
+SYN-2025-00367,2025-01-20,spontaneous,HCP,JP,69,F,unknown,serious,0,Synthetic narrative for SYN-2025-00367.,4
+SYN-2025-00368,2025-11-21,literature,other,GB,3,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00368.,4
+SYN-2025-00369,2025-06-19,study,other,DE,74,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00369.,1
+SYN-2025-00370,2025-01-27,spontaneous,other,IN,,F,recovering,serious,0,Synthetic narrative for SYN-2025-00370.,2
+SYN-2025-00371,2025-08-17,literature,HCP,GB,69,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00371.,3
+SYN-2025-00372,2025-03-20,spontaneous,other,,46,M,recovering,serious,0,Synthetic narrative for SYN-2025-00372.,6
+SYN-2025-00373,2025-07-14,literature,consumer,FR,88,F,recovered,serious,0,Synthetic narrative for SYN-2025-00373.,5
+SYN-2025-00374,2025-05-17,study,other,US,88,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00374.,5
+SYN-2025-00375,2025-01-05,literature,consumer,US,38,F,recovered,serious,0,Synthetic narrative for SYN-2025-00375.,2
+SYN-2025-00376,2025-03-03,study,other,GB,25,M,recovering,serious,0,Synthetic narrative for SYN-2025-00376.,6
+SYN-2025-00377,2025-05-22,spontaneous,consumer,GB,9,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00377.,4
+SYN-2025-00378,2025-02-05,literature,HCP,US,71,,recovered,non-serious,0,Synthetic narrative for SYN-2025-00378.,2
+SYN-2025-00379,2025-05-13,literature,HCP,FR,21,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00379.,1
+SYN-2025-00380,2025-09-21,spontaneous,other,US,2,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00380.,6
+SYN-2025-00381,2025-07-07,literature,other,US,24,M,recovering,serious,0,Synthetic narrative for SYN-2025-00381.,4
+SYN-2025-00382,2025-09-07,spontaneous,HCP,IN,77,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00382.,4
+SYN-2025-00383,2025-11-26,spontaneous,HCP,DE,9,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00383.,6
+SYN-2025-00384,2025-04-19,spontaneous,other,BR,31,M,fatal,serious,0,Synthetic narrative for SYN-2025-00384.,1
+SYN-2025-00385,2025-03-30,study,HCP,GB,77,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00385.,1
+SYN-2025-00386,2025-11-12,study,other,FR,43,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00386.,6
+SYN-2025-00387,2025-04-20,spontaneous,consumer,US,91,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00387.,5
+SYN-2025-00388,2025-02-21,literature,HCP,IN,2,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00388.,1
+SYN-2025-00389,2025-03-15,study,HCP,JP,65,M,recovered,serious,1,Synthetic narrative for SYN-2025-00389.,6
+SYN-2025-00390,2025-11-13,spontaneous,consumer,IN,26,M,recovering,serious,0,Synthetic narrative for SYN-2025-00390.,2
+SYN-2025-00391,2025-05-26,literature,HCP,IN,8,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00391.,2
+SYN-2025-00392,2025-03-01,literature,consumer,US,88,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00392.,2
+SYN-2025-00393,2025-02-20,spontaneous,HCP,FR,76,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00393.,1
+SYN-2025-00394,2025-11-09,spontaneous,other,DE,36,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00394.,3
+SYN-2025-00395,2025-10-19,literature,HCP,GB,45,M,recovering,serious,0,Synthetic narrative for SYN-2025-00395.,3
+SYN-2025-00396,2025-02-14,literature,consumer,IN,56,M,recovering,serious,0,Synthetic narrative for SYN-2025-00396.,2
+SYN-2025-00397,2025-10-21,study,HCP,FR,69,F,recovering,serious,0,Synthetic narrative for SYN-2025-00397.,4
+SYN-2025-00398,2025-03-09,literature,other,DE,22,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00398.,5
+SYN-2025-00399,2025-08-26,study,other,IN,,M,recovering,serious,0,Synthetic narrative for SYN-2025-00399.,4
+SYN-2025-00400,2025-02-11,study,consumer,IN,16,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00400.,3
+SYN-2025-00401,2025-07-07,spontaneous,consumer,US,71,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00401.,6
+SYN-2025-00402,2025-04-26,spontaneous,HCP,DE,46,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00402.,4
+SYN-2025-00403,2025-09-30,study,HCP,US,60,M,recovering,serious,0,Synthetic narrative for SYN-2025-00403.,1
+SYN-2025-00404,2025-04-15,study,other,US,62,F,recovered,serious,0,Synthetic narrative for SYN-2025-00404.,4
+SYN-2025-00405,2025-09-24,literature,consumer,BR,87,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00405.,4
+SYN-2025-00406,2025-03-29,literature,consumer,US,81,M,fatal,serious,1,Synthetic narrative for SYN-2025-00406.,6
+SYN-2025-00407,2025-08-14,study,consumer,DE,20,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00407.,4
+SYN-2025-00408,2025-06-04,spontaneous,consumer,DE,21,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00408.,6
+SYN-2025-00409,2025-06-01,study,other,US,74,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00409.,3
+SYN-2025-00410,2025-03-13,spontaneous,consumer,DE,13,F,recovering,serious,0,Synthetic narrative for SYN-2025-00410.,1
+SYN-2025-00411,2025-02-14,study,consumer,FR,20,F,unknown,serious,0,Synthetic narrative for SYN-2025-00411.,3
+SYN-2025-00412,2025-08-15,spontaneous,other,BR,13,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00412.,2
+SYN-2025-00413,2025-06-21,literature,other,DE,55,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00413.,5
+SYN-2025-00414,2025-04-06,study,consumer,FR,73,F,recovered,serious,0,Synthetic narrative for SYN-2025-00414.,2
+SYN-2025-00415,2025-08-02,spontaneous,other,JP,48,F,fatal,serious,1,Synthetic narrative for SYN-2025-00415.,5
+SYN-2025-00416,2025-09-20,literature,consumer,JP,19,F,recovered,serious,0,Synthetic narrative for SYN-2025-00416.,2
+SYN-2025-00417,2025-09-21,spontaneous,other,DE,42,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00417.,3
+SYN-2025-00418,2025-10-24,literature,consumer,FR,45,M,recovering,serious,0,Synthetic narrative for SYN-2025-00418.,1
+SYN-2025-00419,2025-08-02,spontaneous,consumer,DE,41,F,recovered,serious,0,Synthetic narrative for SYN-2025-00419.,2
+SYN-2025-00420,2025-04-24,spontaneous,consumer,JP,16,M,fatal,serious,1,Synthetic narrative for SYN-2025-00420.,1
+SYN-2025-00421,2025-08-29,spontaneous,HCP,GB,17,M,recovered,serious,0,Synthetic narrative for SYN-2025-00421.,5
+SYN-2025-00422,2025-10-24,study,HCP,BR,74,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00422.,1
+SYN-2025-00423,2025-04-22,study,HCP,US,66,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00423.,3
+SYN-2025-00424,2025-07-14,spontaneous,other,US,65,F,fatal,serious,1,Synthetic narrative for SYN-2025-00424.,6
+SYN-2025-00425,2025-11-04,literature,HCP,GB,10,F,unknown,serious,0,Synthetic narrative for SYN-2025-00425.,6
+SYN-2025-00426,2025-03-15,spontaneous,consumer,US,45,M,unknown,serious,1,Synthetic narrative for SYN-2025-00426.,5
+SYN-2025-00427,2025-11-26,spontaneous,consumer,IN,17,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00427.,4
+SYN-2025-00428,2025-01-14,spontaneous,HCP,JP,68,F,recovering,serious,0,Synthetic narrative for SYN-2025-00428.,4
+SYN-2025-00429,2025-03-02,spontaneous,HCP,US,73,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00429.,6
+SYN-2025-00430,2025-03-10,study,consumer,JP,72,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00430.,4
+SYN-2025-00431,2025-01-29,literature,consumer,IN,5,M,recovering,serious,0,Synthetic narrative for SYN-2025-00431.,2
+SYN-2025-00432,2025-07-14,spontaneous,other,US,33,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00432.,6
+SYN-2025-00433,2025-02-03,spontaneous,consumer,JP,56,F,recovering,serious,0,Synthetic narrative for SYN-2025-00433.,3
+SYN-2025-00434,2025-02-21,study,consumer,US,80,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00434.,3
+SYN-2025-00435,2025-05-16,study,HCP,JP,76,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00435.,5
+SYN-2025-00436,2025-10-18,literature,other,GB,40,,recovering,serious,0,Synthetic narrative for SYN-2025-00436.,6
+SYN-2025-00437,2025-01-10,study,consumer,,83,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00437.,5
+SYN-2025-00438,2025-08-25,literature,consumer,DE,10,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00438.,4
+SYN-2025-00439,2025-03-24,spontaneous,HCP,IN,33,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00439.,4
+SYN-2025-00440,2025-01-19,literature,other,BR,24,M,recovered,serious,0,Synthetic narrative for SYN-2025-00440.,6
+SYN-2025-00441,2025-02-02,literature,other,GB,19,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00441.,1
+SYN-2025-00442,2025-02-16,study,other,FR,32,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00442.,2
+SYN-2025-00443,2025-04-20,study,HCP,DE,71,F,recovering,serious,0,Synthetic narrative for SYN-2025-00443.,4
+SYN-2025-00444,2025-05-03,literature,other,IN,70,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00444.,4
+SYN-2025-00445,2025-05-11,spontaneous,consumer,JP,42,F,fatal,non-serious,0,Synthetic narrative for SYN-2025-00445.,1
+SYN-2025-00446,2025-08-30,spontaneous,other,DE,66,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00446.,3
+SYN-2025-00447,2025-11-25,study,consumer,DE,75,M,recovered,serious,0,Synthetic narrative for SYN-2025-00447.,1
+SYN-2025-00448,2025-11-01,study,other,GB,43,F,recovered,serious,0,Synthetic narrative for SYN-2025-00448.,2
+SYN-2025-00449,2025-01-12,spontaneous,consumer,JP,23,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00449.,4
+SYN-2025-00450,2025-03-02,study,consumer,IN,30,M,recovering,serious,0,Synthetic narrative for SYN-2025-00450.,2
+SYN-2025-00451,2025-11-04,spontaneous,consumer,GB,,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00451.,3
+SYN-2025-00452,2025-08-19,spontaneous,consumer,US,43,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00452.,6
+SYN-2025-00453,2025-02-18,literature,other,JP,78,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00453.,1
+SYN-2025-00454,2025-07-22,literature,consumer,,13,F,fatal,serious,1,Synthetic narrative for SYN-2025-00454.,6
+SYN-2025-00455,2025-07-04,literature,HCP,DE,64,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00455.,5
+SYN-2025-00456,2025-05-14,spontaneous,consumer,,92,F,unknown,serious,0,Synthetic narrative for SYN-2025-00456.,4
+SYN-2025-00457,2025-05-26,study,other,BR,,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00457.,5
+SYN-2025-00458,2025-02-09,study,other,IN,52,F,recovered,serious,0,Synthetic narrative for SYN-2025-00458.,5
+SYN-2025-00459,2025-08-21,spontaneous,other,BR,59,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00459.,6
+SYN-2025-00460,2025-01-25,study,other,FR,13,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00460.,3
+SYN-2025-00461,2025-03-25,study,HCP,IN,40,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00461.,4
+SYN-2025-00462,2025-02-19,study,other,FR,13,F,recovering,serious,0,Synthetic narrative for SYN-2025-00462.,3
+SYN-2025-00463,2025-09-11,literature,HCP,GB,63,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00463.,2
+SYN-2025-00464,2025-09-25,spontaneous,other,IN,67,F,recovered,serious,0,Synthetic narrative for SYN-2025-00464.,4
+SYN-2025-00465,2025-10-27,spontaneous,consumer,IN,12,F,recovering,serious,0,Synthetic narrative for SYN-2025-00465.,6
+SYN-2025-00466,2025-06-24,study,HCP,FR,70,M,recovered,serious,0,Synthetic narrative for SYN-2025-00466.,1
+SYN-2025-00467,2025-06-04,spontaneous,other,US,5,M,recovered,serious,0,Synthetic narrative for SYN-2025-00467.,4
+SYN-2025-00468,2025-02-14,spontaneous,other,JP,58,F,recovered,serious,0,Synthetic narrative for SYN-2025-00468.,4
+SYN-2025-00469,2025-01-27,literature,consumer,JP,76,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00469.,1
+SYN-2025-00470,2025-09-20,literature,HCP,JP,9,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00470.,4
+SYN-2025-00471,2025-02-02,literature,other,JP,46,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00471.,6
+SYN-2025-00472,2025-05-28,study,consumer,BR,86,F,recovering,serious,0,Synthetic narrative for SYN-2025-00472.,2
+SYN-2025-00473,2025-09-05,literature,consumer,DE,32,M,recovering,serious,0,Synthetic narrative for SYN-2025-00473.,5
+SYN-2025-00474,2025-09-15,spontaneous,HCP,BR,30,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00474.,3
+SYN-2025-00475,2025-10-13,study,other,IN,92,M,fatal,non-serious,0,Synthetic narrative for SYN-2025-00475.,4
+SYN-2025-00476,2025-11-09,spontaneous,HCP,JP,17,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00476.,3
+SYN-2025-00477,2025-08-15,spontaneous,HCP,FR,55,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00477.,2
+SYN-2025-00478,2025-11-19,literature,consumer,GB,68,F,fatal,serious,1,Synthetic narrative for SYN-2025-00478.,1
+SYN-2025-00479,2025-08-11,study,HCP,JP,86,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00479.,4
+SYN-2025-00480,2025-06-10,spontaneous,other,FR,59,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00480.,5
+SYN-2025-00481,2025-06-04,spontaneous,other,BR,38,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00481.,1
+SYN-2025-00482,2025-10-04,literature,other,IN,9,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00482.,3
+SYN-2025-00483,2025-01-25,spontaneous,other,BR,74,M,recovering,serious,0,Synthetic narrative for SYN-2025-00483.,3
+SYN-2025-00484,2025-09-22,literature,consumer,IN,13,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00484.,4
+SYN-2025-00485,2025-08-17,study,consumer,GB,35,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00485.,6
+SYN-2025-00486,2025-09-08,study,consumer,US,92,M,recovered,serious,0,Synthetic narrative for SYN-2025-00486.,6
+SYN-2025-00487,2025-02-26,spontaneous,consumer,DE,49,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00487.,3
+SYN-2025-00488,2025-03-14,literature,HCP,US,64,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00488.,1
+SYN-2025-00489,2025-10-21,study,other,US,19,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00489.,4
+SYN-2025-00490,2025-06-16,spontaneous,consumer,,71,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00490.,6
+SYN-2025-00491,2025-02-15,study,other,IN,84,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00491.,2
+SYN-2025-00492,2025-01-10,study,consumer,IN,70,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00492.,4
+SYN-2025-00493,2025-01-12,literature,consumer,DE,13,,fatal,non-serious,0,Synthetic narrative for SYN-2025-00493.,1
+SYN-2025-00494,2025-03-15,study,HCP,IN,80,F,unknown,serious,0,Synthetic narrative for SYN-2025-00494.,2
+SYN-2025-00495,2025-05-13,study,other,US,65,F,recovered,serious,0,Synthetic narrative for SYN-2025-00495.,1
+SYN-2025-00496,2025-07-28,study,HCP,US,73,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00496.,3
+SYN-2025-00497,2025-02-12,spontaneous,HCP,BR,56,F,recovering,serious,0,Synthetic narrative for SYN-2025-00497.,1
+SYN-2025-00498,2025-07-14,spontaneous,other,BR,74,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00498.,3
+SYN-2025-00499,2025-04-18,study,consumer,GB,92,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00499.,3
+SYN-2025-00500,2025-04-18,spontaneous,other,IN,79,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00500.,1
+SYN-2025-00501,2025-10-12,study,other,IN,70,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00501.,6
+SYN-2025-00502,2025-04-01,spontaneous,HCP,JP,4,F,recovered,serious,0,Synthetic narrative for SYN-2025-00502.,6
+SYN-2025-00503,2025-05-24,study,consumer,IN,37,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00503.,2
+SYN-2025-00504,2025-10-17,spontaneous,consumer,BR,31,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00504.,2
+SYN-2025-00505,2025-06-15,literature,consumer,DE,68,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00505.,6
+SYN-2025-00506,2025-08-04,spontaneous,other,GB,5,,recovered,serious,0,Synthetic narrative for SYN-2025-00506.,6
+SYN-2025-00507,2025-01-15,literature,consumer,US,15,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00507.,2
+SYN-2025-00508,2025-09-24,study,consumer,BR,17,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00508.,1
+SYN-2025-00509,2025-08-15,study,HCP,BR,8,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00509.,4
+SYN-2025-00510,2025-07-30,literature,consumer,FR,56,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00510.,3
+SYN-2025-00511,2025-06-18,spontaneous,other,GB,26,M,recovering,serious,0,Synthetic narrative for SYN-2025-00511.,6
+SYN-2025-00512,2025-05-05,literature,other,JP,47,F,recovered,serious,0,Synthetic narrative for SYN-2025-00512.,5
+SYN-2025-00513,2025-01-05,study,other,GB,8,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00513.,3
+SYN-2025-00514,2025-04-14,literature,other,JP,44,,recovering,non-serious,0,Synthetic narrative for SYN-2025-00514.,5
+SYN-2025-00515,2025-01-22,literature,other,US,32,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00515.,6
+SYN-2025-00516,2025-07-24,spontaneous,other,IN,20,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00516.,4
+SYN-2025-00517,2025-01-16,study,HCP,DE,72,M,unknown,serious,0,Synthetic narrative for SYN-2025-00517.,2
+SYN-2025-00518,2025-07-14,spontaneous,consumer,GB,49,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00518.,5
+SYN-2025-00519,2025-03-08,study,HCP,IN,80,M,recovering,serious,0,Synthetic narrative for SYN-2025-00519.,5
+SYN-2025-00520,2025-04-18,study,consumer,FR,68,F,recovered,serious,1,Synthetic narrative for SYN-2025-00520.,2
+SYN-2025-00521,2025-04-17,spontaneous,consumer,FR,50,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00521.,3
+SYN-2025-00522,2025-02-13,study,consumer,FR,59,F,recovering,serious,0,Synthetic narrative for SYN-2025-00522.,4
+SYN-2025-00523,2025-04-30,study,other,BR,84,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00523.,3
+SYN-2025-00524,2025-02-06,study,consumer,US,92,M,fatal,serious,1,Synthetic narrative for SYN-2025-00524.,6
+SYN-2025-00525,2025-07-27,spontaneous,consumer,US,31,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00525.,4
+SYN-2025-00526,2025-06-10,literature,HCP,BR,18,F,recovering,serious,0,Synthetic narrative for SYN-2025-00526.,6
+SYN-2025-00527,2025-06-16,spontaneous,consumer,BR,82,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00527.,4
+SYN-2025-00528,2025-10-01,literature,HCP,US,15,M,recovering,serious,0,Synthetic narrative for SYN-2025-00528.,1
+SYN-2025-00529,2025-05-26,spontaneous,consumer,BR,3,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00529.,3
+SYN-2025-00530,2025-02-26,spontaneous,HCP,GB,28,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00530.,4
+SYN-2025-00531,2025-10-22,spontaneous,consumer,IN,53,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00531.,5
+SYN-2025-00532,2025-08-22,spontaneous,consumer,US,24,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00532.,4
+SYN-2025-00533,2025-10-19,literature,other,BR,39,M,fatal,non-serious,0,Synthetic narrative for SYN-2025-00533.,6
+SYN-2025-00534,2025-10-11,literature,consumer,FR,23,F,recovered,serious,0,Synthetic narrative for SYN-2025-00534.,2
+SYN-2025-00535,2025-07-15,spontaneous,consumer,IN,92,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00535.,3
+SYN-2025-00536,2025-02-04,spontaneous,consumer,GB,37,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00536.,2
+SYN-2025-00537,2025-05-31,spontaneous,consumer,DE,24,M,not recovered,serious,1,Synthetic narrative for SYN-2025-00537.,6
+SYN-2025-00538,2025-07-19,spontaneous,consumer,US,27,M,fatal,serious,1,Synthetic narrative for SYN-2025-00538.,1
+SYN-2025-00539,2025-03-27,literature,other,JP,26,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00539.,5
+SYN-2025-00540,2025-07-02,literature,HCP,FR,30,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00540.,6
+SYN-2025-00541,2025-02-04,spontaneous,other,BR,74,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00541.,3
+SYN-2025-00542,2025-03-31,literature,HCP,BR,76,F,recovering,serious,0,Synthetic narrative for SYN-2025-00542.,4
+SYN-2025-00543,2025-06-08,spontaneous,HCP,DE,65,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00543.,2
+SYN-2025-00544,2025-11-25,literature,HCP,DE,42,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00544.,5
+SYN-2025-00545,2025-04-16,study,other,US,79,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00545.,5
+SYN-2025-00546,2025-11-19,spontaneous,HCP,IN,24,M,fatal,serious,1,Synthetic narrative for SYN-2025-00546.,2
+SYN-2025-00547,2025-05-06,literature,other,US,36,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00547.,1
+SYN-2025-00548,2025-03-27,spontaneous,consumer,IN,50,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00548.,1
+SYN-2025-00549,2025-03-31,literature,HCP,JP,62,M,fatal,serious,1,Synthetic narrative for SYN-2025-00549.,2
+SYN-2025-00550,2025-07-27,literature,HCP,IN,51,M,recovering,serious,0,Synthetic narrative for SYN-2025-00550.,2
+SYN-2025-00551,2025-09-02,study,other,JP,20,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00551.,5
+SYN-2025-00552,2025-05-07,spontaneous,other,JP,,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00552.,6
+SYN-2025-00553,2025-04-07,study,other,FR,77,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00553.,6
+SYN-2025-00554,2025-05-18,spontaneous,HCP,GB,91,F,fatal,serious,1,Synthetic narrative for SYN-2025-00554.,5
+SYN-2025-00555,2025-04-04,spontaneous,HCP,IN,25,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00555.,3
+SYN-2025-00556,2025-11-16,literature,HCP,DE,10,F,recovered,serious,0,Synthetic narrative for SYN-2025-00556.,1
+SYN-2025-00557,2025-05-17,spontaneous,HCP,BR,2,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00557.,5
+SYN-2025-00558,2025-08-08,spontaneous,consumer,JP,53,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00558.,5
+SYN-2025-00559,2025-02-21,spontaneous,other,IN,69,F,unknown,serious,0,Synthetic narrative for SYN-2025-00559.,6
+SYN-2025-00560,2025-04-07,spontaneous,other,DE,7,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00560.,6
+SYN-2025-00561,2025-09-06,literature,other,GB,91,,recovered,non-serious,0,Synthetic narrative for SYN-2025-00561.,6
+SYN-2025-00562,2025-04-10,literature,HCP,DE,88,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00562.,2
+SYN-2025-00563,2025-04-19,study,HCP,US,43,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00563.,3
+SYN-2025-00564,2025-09-01,literature,HCP,GB,90,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00564.,2
+SYN-2025-00565,2025-04-25,study,other,US,16,F,recovered,serious,0,Synthetic narrative for SYN-2025-00565.,2
+SYN-2025-00566,2025-07-18,literature,HCP,BR,60,F,recovered,serious,0,Synthetic narrative for SYN-2025-00566.,2
+SYN-2025-00567,2025-11-03,study,other,FR,82,M,unknown,serious,0,Synthetic narrative for SYN-2025-00567.,4
+SYN-2025-00568,2025-04-26,literature,other,GB,22,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00568.,5
+SYN-2025-00569,2025-07-20,study,consumer,IN,18,F,recovered,serious,,Synthetic narrative for SYN-2025-00569.,5
+SYN-2025-00570,2025-05-30,literature,other,GB,75,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00570.,6
+SYN-2025-00571,2025-07-02,study,consumer,US,82,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00571.,2
+SYN-2025-00572,2025-07-12,literature,consumer,JP,85,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00572.,3
+SYN-2025-00573,2025-10-28,spontaneous,other,US,51,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00573.,6
+SYN-2025-00574,2025-03-06,study,HCP,FR,91,M,fatal,non-serious,0,Synthetic narrative for SYN-2025-00574.,4
+SYN-2025-00575,2025-09-23,spontaneous,HCP,GB,,M,unknown,serious,0,Synthetic narrative for SYN-2025-00575.,1
+SYN-2025-00576,2025-01-18,study,HCP,FR,86,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00576.,2
+SYN-2025-00577,2025-05-31,literature,other,BR,67,M,recovering,serious,0,Synthetic narrative for SYN-2025-00577.,6
+SYN-2025-00578,2025-11-05,study,consumer,IN,,F,recovered,non-serious,,Synthetic narrative for SYN-2025-00578.,3
+SYN-2025-00579,2025-08-22,spontaneous,other,US,11,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00579.,6
+SYN-2025-00580,2025-09-19,literature,consumer,IN,79,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00580.,1
+SYN-2025-00581,2025-02-26,literature,consumer,US,30,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00581.,1
+SYN-2025-00582,2025-03-31,spontaneous,other,DE,91,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00582.,5
+SYN-2025-00583,2025-03-29,study,other,BR,78,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00583.,4
+SYN-2025-00584,2025-01-05,study,other,DE,92,M,fatal,serious,1,Synthetic narrative for SYN-2025-00584.,6
+SYN-2025-00585,2025-05-22,spontaneous,other,IN,11,M,recovered,serious,1,Synthetic narrative for SYN-2025-00585.,1
+SYN-2025-00586,2025-07-27,study,consumer,JP,70,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00586.,2
+SYN-2025-00587,2025-08-18,literature,HCP,FR,65,F,recovered,serious,0,Synthetic narrative for SYN-2025-00587.,2
+SYN-2025-00588,2025-04-22,spontaneous,consumer,IN,80,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00588.,3
+SYN-2025-00589,2025-01-05,literature,HCP,FR,2,M,unknown,serious,0,Synthetic narrative for SYN-2025-00589.,6
+SYN-2025-00590,2025-10-02,study,consumer,IN,47,M,recovered,serious,0,Synthetic narrative for SYN-2025-00590.,1
+SYN-2025-00591,2025-09-03,study,other,US,43,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00591.,5
+SYN-2025-00592,2025-01-07,study,other,IN,57,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00592.,3
+SYN-2025-00593,2025-03-20,literature,other,US,87,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00593.,2
+SYN-2025-00594,2025-10-30,spontaneous,consumer,US,20,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00594.,1
+SYN-2025-00595,2025-01-27,literature,consumer,FR,9,F,recovered,serious,0,Synthetic narrative for SYN-2025-00595.,6
+SYN-2025-00596,2025-05-07,study,other,DE,29,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00596.,4
+SYN-2025-00597,2025-04-05,study,HCP,,48,F,fatal,serious,1,Synthetic narrative for SYN-2025-00597.,6
+SYN-2025-00598,2025-02-24,spontaneous,HCP,JP,59,M,unknown,serious,1,Synthetic narrative for SYN-2025-00598.,1
+SYN-2025-00599,2025-01-23,study,consumer,DE,59,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00599.,4
+SYN-2025-00600,2025-09-26,spontaneous,other,IN,90,M,recovered,serious,0,Synthetic narrative for SYN-2025-00600.,6
+SYN-2025-00601,2025-04-05,study,consumer,BR,92,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00601.,3
+SYN-2025-00602,2025-05-18,literature,HCP,JP,20,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00602.,2
+SYN-2025-00603,2025-05-08,spontaneous,other,BR,35,M,fatal,serious,1,Synthetic narrative for SYN-2025-00603.,4
+SYN-2025-00604,2025-07-15,spontaneous,consumer,DE,28,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00604.,2
+SYN-2025-00605,2025-04-03,study,HCP,JP,38,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00605.,3
+SYN-2025-00606,2025-11-08,study,consumer,IN,,M,recovered,serious,0,Synthetic narrative for SYN-2025-00606.,6
+SYN-2025-00607,2025-03-09,study,HCP,GB,3,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00607.,5
+SYN-2025-00608,2025-03-13,literature,consumer,FR,21,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00608.,1
+SYN-2025-00609,2025-10-06,study,consumer,US,2,M,recovered,serious,0,Synthetic narrative for SYN-2025-00609.,1
+SYN-2025-00610,2025-02-27,literature,consumer,IN,80,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00610.,1
+SYN-2025-00611,2025-11-06,study,consumer,US,87,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00611.,5
+SYN-2025-00612,2025-05-19,study,HCP,GB,2,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00612.,6
+SYN-2025-00613,2025-09-02,spontaneous,HCP,DE,,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00613.,4
+SYN-2025-00614,2025-07-31,study,HCP,FR,55,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00614.,5
+SYN-2025-00615,2025-10-02,study,other,GB,30,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00615.,2
+SYN-2025-00616,2025-08-31,spontaneous,consumer,FR,20,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00616.,2
+SYN-2025-00617,2025-01-14,study,HCP,FR,78,M,recovered,serious,0,Synthetic narrative for SYN-2025-00617.,1
+SYN-2025-00618,2025-08-29,study,other,IN,,,fatal,serious,1,Synthetic narrative for SYN-2025-00618.,2
+SYN-2025-00619,2025-10-11,literature,HCP,DE,13,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00619.,2
+SYN-2025-00620,2025-04-05,literature,other,JP,53,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00620.,2
+SYN-2025-00621,2025-02-25,spontaneous,HCP,DE,22,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00621.,1
+SYN-2025-00622,2025-04-07,spontaneous,other,BR,7,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00622.,1
+SYN-2025-00623,2025-06-08,study,HCP,DE,52,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00623.,2
+SYN-2025-00624,2025-09-15,literature,other,GB,6,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00624.,2
+SYN-2025-00625,2025-04-21,study,other,JP,79,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00625.,4
+SYN-2025-00626,2025-07-18,study,other,FR,14,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00626.,2
+SYN-2025-00627,2025-02-18,literature,other,DE,47,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00627.,1
+SYN-2025-00628,2025-08-31,literature,consumer,FR,54,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00628.,4
+SYN-2025-00629,2025-01-22,study,other,IN,21,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00629.,3
+SYN-2025-00630,2025-02-17,spontaneous,HCP,JP,15,F,recovering,serious,0,Synthetic narrative for SYN-2025-00630.,4
+SYN-2025-00631,2025-04-19,study,HCP,DE,74,,fatal,serious,1,Synthetic narrative for SYN-2025-00631.,5
+SYN-2025-00632,2025-05-19,literature,HCP,DE,59,F,recovered,serious,0,Synthetic narrative for SYN-2025-00632.,5
+SYN-2025-00633,2025-06-25,literature,other,JP,22,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00633.,3
+SYN-2025-00634,2025-06-12,study,consumer,DE,68,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00634.,4
+SYN-2025-00635,2025-10-24,study,other,GB,23,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00635.,2
+SYN-2025-00636,2025-10-23,literature,other,FR,54,F,fatal,serious,1,Synthetic narrative for SYN-2025-00636.,3
+SYN-2025-00637,2025-07-15,literature,other,BR,14,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00637.,1
+SYN-2025-00638,2025-07-30,literature,other,BR,6,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00638.,4
+SYN-2025-00639,2025-10-10,literature,consumer,FR,84,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00639.,1
+SYN-2025-00640,2025-05-26,literature,other,US,2,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00640.,1
+SYN-2025-00641,2025-07-11,study,consumer,US,80,F,fatal,serious,1,Synthetic narrative for SYN-2025-00641.,1
+SYN-2025-00642,2025-02-20,study,consumer,GB,72,M,recovered,serious,0,Synthetic narrative for SYN-2025-00642.,3
+SYN-2025-00643,2025-10-20,literature,HCP,US,85,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00643.,3
+SYN-2025-00644,2025-07-13,study,HCP,JP,76,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00644.,1
+SYN-2025-00645,2025-04-03,spontaneous,consumer,GB,4,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00645.,1
+SYN-2025-00646,2025-08-03,spontaneous,HCP,DE,3,M,recovering,non-serious,,Synthetic narrative for SYN-2025-00646.,6
+SYN-2025-00647,2025-06-25,spontaneous,other,IN,70,M,not recovered,serious,1,Synthetic narrative for SYN-2025-00647.,5
+SYN-2025-00648,2025-05-18,study,other,DE,61,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00648.,4
+SYN-2025-00649,2025-05-09,literature,HCP,BR,77,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00649.,2
+SYN-2025-00650,2025-08-17,spontaneous,other,DE,49,M,fatal,serious,1,Synthetic narrative for SYN-2025-00650.,4
+SYN-2025-00651,2025-07-23,spontaneous,consumer,US,11,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00651.,6
+SYN-2025-00652,2025-06-10,spontaneous,consumer,BR,43,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00652.,5
+SYN-2025-00653,2025-11-05,study,other,IN,75,F,recovered,serious,0,Synthetic narrative for SYN-2025-00653.,6
+SYN-2025-00654,2025-01-24,study,consumer,US,75,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00654.,3
+SYN-2025-00655,2025-11-27,literature,consumer,GB,46,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00655.,1
+SYN-2025-00656,2025-09-10,spontaneous,HCP,GB,3,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00656.,1
+SYN-2025-00657,2025-07-08,spontaneous,HCP,IN,40,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00657.,3
+SYN-2025-00658,2025-08-24,literature,other,FR,87,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00658.,5
+SYN-2025-00659,2025-09-02,spontaneous,consumer,GB,39,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00659.,3
+SYN-2025-00660,2025-09-11,literature,HCP,,15,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00660.,2
+SYN-2025-00661,2025-08-21,literature,other,BR,27,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00661.,2
+SYN-2025-00662,2025-02-22,literature,HCP,DE,,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00662.,6
+SYN-2025-00663,2025-05-16,study,consumer,BR,44,M,recovered,serious,0,Synthetic narrative for SYN-2025-00663.,4
+SYN-2025-00664,2025-04-10,study,consumer,BR,57,M,recovered,serious,0,Synthetic narrative for SYN-2025-00664.,6
+SYN-2025-00665,2025-05-03,study,other,FR,52,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00665.,1
+SYN-2025-00666,2025-04-16,study,consumer,JP,2,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00666.,2
+SYN-2025-00667,2025-06-06,literature,consumer,US,3,F,recovered,serious,0,Synthetic narrative for SYN-2025-00667.,4
+SYN-2025-00668,2025-08-31,spontaneous,other,JP,39,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00668.,5
+SYN-2025-00669,2025-02-18,study,consumer,JP,64,F,recovered,serious,0,Synthetic narrative for SYN-2025-00669.,3
+SYN-2025-00670,2025-02-27,spontaneous,other,US,47,F,unknown,serious,0,Synthetic narrative for SYN-2025-00670.,1
+SYN-2025-00671,2025-11-24,literature,other,US,35,F,recovering,non-serious,,Synthetic narrative for SYN-2025-00671.,3
+SYN-2025-00672,2025-06-08,study,HCP,FR,60,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00672.,3
+SYN-2025-00673,2025-03-17,study,other,US,40,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00673.,3
+SYN-2025-00674,2025-08-21,literature,consumer,IN,57,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00674.,6
+SYN-2025-00675,2025-03-12,study,HCP,IN,36,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00675.,6
+SYN-2025-00676,2025-02-11,study,other,FR,56,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00676.,1
+SYN-2025-00677,2025-06-09,study,HCP,JP,27,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00677.,2
+SYN-2025-00678,2025-06-06,spontaneous,consumer,GB,57,,recovering,non-serious,0,Synthetic narrative for SYN-2025-00678.,2
+SYN-2025-00679,2025-06-10,literature,consumer,FR,54,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00679.,1
+SYN-2025-00680,2025-02-15,literature,HCP,BR,71,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00680.,1
+SYN-2025-00681,2025-08-24,spontaneous,consumer,BR,14,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00681.,5
+SYN-2025-00682,2025-04-15,study,other,GB,21,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00682.,6
+SYN-2025-00683,2025-11-16,spontaneous,HCP,US,15,F,recovered,serious,0,Synthetic narrative for SYN-2025-00683.,1
+SYN-2025-00684,2025-11-10,spontaneous,HCP,US,86,M,recovered,serious,0,Synthetic narrative for SYN-2025-00684.,2
+SYN-2025-00685,2025-07-20,spontaneous,HCP,DE,60,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00685.,5
+SYN-2025-00686,2025-06-05,spontaneous,consumer,US,61,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00686.,3
+SYN-2025-00687,2025-09-14,spontaneous,HCP,JP,21,F,recovered,serious,0,Synthetic narrative for SYN-2025-00687.,6
+SYN-2025-00688,2025-07-12,study,other,DE,18,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00688.,5
+SYN-2025-00689,2025-03-23,literature,consumer,GB,31,M,unknown,serious,0,Synthetic narrative for SYN-2025-00689.,1
+SYN-2025-00690,2025-01-20,spontaneous,consumer,IN,91,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00690.,4
+SYN-2025-00691,2025-05-27,spontaneous,HCP,BR,5,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00691.,2
+SYN-2025-00692,2025-06-24,spontaneous,HCP,BR,62,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00692.,3
+SYN-2025-00693,2025-08-13,spontaneous,other,,14,M,recovering,non-serious,,Synthetic narrative for SYN-2025-00693.,4
+SYN-2025-00694,2025-10-04,literature,consumer,JP,47,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00694.,2
+SYN-2025-00695,2025-10-22,spontaneous,other,JP,16,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00695.,3
+SYN-2025-00696,2025-08-04,spontaneous,other,GB,44,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00696.,2
+SYN-2025-00697,2025-11-09,study,other,BR,12,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00697.,2
+SYN-2025-00698,2025-04-26,spontaneous,HCP,IN,27,F,unknown,serious,0,Synthetic narrative for SYN-2025-00698.,6
+SYN-2025-00699,2025-03-01,spontaneous,consumer,FR,9,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00699.,2
+SYN-2025-00700,2025-07-31,spontaneous,HCP,IN,9,M,fatal,serious,0,Synthetic narrative for SYN-2025-00700.,4
+SYN-2025-00701,2025-11-07,literature,other,US,65,,recovered,serious,0,Synthetic narrative for SYN-2025-00701.,2
+SYN-2025-00702,2025-09-27,study,consumer,DE,12,M,unknown,serious,1,Synthetic narrative for SYN-2025-00702.,2
+SYN-2025-00703,2025-05-01,literature,consumer,BR,51,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00703.,1
+SYN-2025-00704,2025-04-16,literature,HCP,BR,46,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00704.,5
+SYN-2025-00705,2025-04-21,study,other,GB,9,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00705.,5
+SYN-2025-00706,2025-10-18,spontaneous,HCP,IN,37,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00706.,1
+SYN-2025-00707,2025-11-12,study,HCP,IN,41,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00707.,3
+SYN-2025-00708,2025-01-09,study,HCP,FR,9,M,recovering,serious,0,Synthetic narrative for SYN-2025-00708.,3
+SYN-2025-00709,2025-05-13,study,other,IN,31,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00709.,6
+SYN-2025-00710,2025-06-12,literature,HCP,JP,47,M,unknown,serious,0,Synthetic narrative for SYN-2025-00710.,5
+SYN-2025-00711,2025-05-02,literature,HCP,JP,56,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00711.,2
+SYN-2025-00712,2025-07-04,literature,other,IN,22,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00712.,1
+SYN-2025-00713,2025-01-14,study,other,GB,76,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00713.,2
+SYN-2025-00714,2025-03-18,spontaneous,other,BR,75,F,recovered,serious,0,Synthetic narrative for SYN-2025-00714.,5
+SYN-2025-00715,2025-05-18,spontaneous,consumer,US,60,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00715.,6
+SYN-2025-00716,2025-07-29,literature,other,FR,79,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00716.,4
+SYN-2025-00717,2025-03-06,literature,consumer,DE,17,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00717.,4
+SYN-2025-00718,2025-03-03,spontaneous,consumer,IN,90,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00718.,1
+SYN-2025-00719,2025-07-01,literature,other,BR,80,M,recovered,serious,0,Synthetic narrative for SYN-2025-00719.,6
+SYN-2025-00720,2025-08-12,study,other,IN,21,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00720.,5
+SYN-2025-00721,2025-08-21,spontaneous,HCP,DE,65,F,recovered,serious,0,Synthetic narrative for SYN-2025-00721.,1
+SYN-2025-00722,2025-01-22,literature,HCP,DE,38,M,fatal,serious,1,Synthetic narrative for SYN-2025-00722.,1
+SYN-2025-00723,2025-04-29,spontaneous,HCP,BR,7,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00723.,1
+SYN-2025-00724,2025-08-07,study,HCP,FR,57,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00724.,3
+SYN-2025-00725,2025-04-24,study,other,BR,88,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00725.,6
+SYN-2025-00726,2025-10-13,spontaneous,HCP,BR,50,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00726.,6
+SYN-2025-00727,2025-09-12,study,other,JP,29,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00727.,4
+SYN-2025-00728,2025-11-09,study,consumer,JP,76,M,recovering,serious,0,Synthetic narrative for SYN-2025-00728.,6
+SYN-2025-00729,2025-05-30,spontaneous,HCP,IN,38,F,recovering,serious,0,Synthetic narrative for SYN-2025-00729.,4
+SYN-2025-00730,2025-07-23,literature,other,US,54,M,recovered,serious,0,Synthetic narrative for SYN-2025-00730.,5
+SYN-2025-00731,2025-05-18,literature,consumer,FR,30,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00731.,5
+SYN-2025-00732,2025-11-09,spontaneous,consumer,IN,92,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00732.,3
+SYN-2025-00733,2025-01-26,study,consumer,GB,,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00733.,2
+SYN-2025-00734,2025-04-21,spontaneous,other,IN,66,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00734.,4
+SYN-2025-00735,2025-06-04,literature,other,,50,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00735.,2
+SYN-2025-00736,2025-02-07,study,other,US,14,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00736.,2
+SYN-2025-00737,2025-08-06,spontaneous,consumer,JP,75,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00737.,4
+SYN-2025-00738,2025-04-24,literature,HCP,FR,52,F,recovering,serious,0,Synthetic narrative for SYN-2025-00738.,5
+SYN-2025-00739,2025-03-15,spontaneous,HCP,FR,80,F,unknown,serious,1,Synthetic narrative for SYN-2025-00739.,5
+SYN-2025-00740,2025-06-14,spontaneous,other,GB,64,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00740.,3
+SYN-2025-00741,2025-08-06,study,HCP,US,27,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00741.,1
+SYN-2025-00742,2025-10-08,literature,other,JP,36,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00742.,5
+SYN-2025-00743,2025-05-29,literature,other,BR,34,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00743.,4
+SYN-2025-00744,2025-03-11,spontaneous,consumer,IN,2,F,recovered,serious,0,Synthetic narrative for SYN-2025-00744.,6
+SYN-2025-00745,2025-11-16,spontaneous,consumer,JP,3,M,recovering,serious,0,Synthetic narrative for SYN-2025-00745.,3
+SYN-2025-00746,2025-05-11,spontaneous,HCP,JP,29,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00746.,2
+SYN-2025-00747,2025-09-25,study,other,DE,80,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00747.,2
+SYN-2025-00748,2025-04-21,spontaneous,consumer,IN,8,M,recovered,serious,0,Synthetic narrative for SYN-2025-00748.,5
+SYN-2025-00749,2025-05-04,literature,consumer,GB,68,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00749.,5
+SYN-2025-00750,2025-11-21,literature,other,IN,73,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00750.,6
+SYN-2025-00751,2025-06-27,spontaneous,consumer,DE,24,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00751.,2
+SYN-2025-00752,2025-06-08,spontaneous,other,DE,6,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00752.,6
+SYN-2025-00753,2025-05-10,study,consumer,BR,82,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00753.,4
+SYN-2025-00754,2025-10-07,spontaneous,other,JP,24,M,unknown,serious,0,Synthetic narrative for SYN-2025-00754.,1
+SYN-2025-00755,2025-11-11,study,HCP,BR,48,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00755.,6
+SYN-2025-00756,2025-09-14,literature,other,US,90,F,recovered,serious,,Synthetic narrative for SYN-2025-00756.,2
+SYN-2025-00757,2025-10-17,spontaneous,HCP,GB,3,M,recovered,serious,1,Synthetic narrative for SYN-2025-00757.,6
+SYN-2025-00758,2025-03-13,spontaneous,HCP,DE,35,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00758.,3
+SYN-2025-00759,2025-10-24,study,HCP,IN,76,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00759.,2
+SYN-2025-00760,2025-08-11,study,other,BR,36,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00760.,5
+SYN-2025-00761,2025-08-28,literature,HCP,FR,77,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00761.,3
+SYN-2025-00762,2025-10-29,spontaneous,HCP,FR,62,F,fatal,non-serious,0,Synthetic narrative for SYN-2025-00762.,3
+SYN-2025-00763,2025-10-07,study,other,JP,57,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00763.,4
+SYN-2025-00764,2025-07-11,study,HCP,FR,56,F,unknown,serious,1,Synthetic narrative for SYN-2025-00764.,5
+SYN-2025-00765,2025-10-18,spontaneous,consumer,GB,20,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00765.,4
+SYN-2025-00766,2025-03-30,literature,HCP,JP,33,M,fatal,non-serious,0,Synthetic narrative for SYN-2025-00766.,6
+SYN-2025-00767,2025-09-02,study,HCP,FR,87,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00767.,4
+SYN-2025-00768,2025-03-07,literature,other,JP,56,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00768.,5
+SYN-2025-00769,2025-10-28,literature,consumer,BR,2,F,recovered,serious,0,Synthetic narrative for SYN-2025-00769.,1
+SYN-2025-00770,2025-06-23,literature,other,GB,63,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00770.,3
+SYN-2025-00771,2025-07-23,study,consumer,GB,3,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00771.,3
+SYN-2025-00772,2025-07-25,study,HCP,BR,59,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00772.,4
+SYN-2025-00773,2025-04-02,spontaneous,other,GB,80,F,unknown,serious,1,Synthetic narrative for SYN-2025-00773.,4
+SYN-2025-00774,2025-06-22,literature,other,IN,78,M,fatal,serious,1,Synthetic narrative for SYN-2025-00774.,3
+SYN-2025-00775,2025-08-09,study,other,BR,60,M,not recovered,serious,1,Synthetic narrative for SYN-2025-00775.,1
+SYN-2025-00776,2025-08-05,study,other,IN,57,M,recovered,non-serious,,Synthetic narrative for SYN-2025-00776.,2
+SYN-2025-00777,2025-11-12,study,consumer,US,57,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00777.,6
+SYN-2025-00778,2025-01-24,literature,HCP,IN,55,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00778.,3
+SYN-2025-00779,2025-11-22,spontaneous,HCP,BR,38,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00779.,5
+SYN-2025-00780,2025-07-19,literature,other,FR,28,M,fatal,serious,1,Synthetic narrative for SYN-2025-00780.,6
+SYN-2025-00781,2025-10-15,spontaneous,HCP,BR,76,M,recovered,serious,1,Synthetic narrative for SYN-2025-00781.,5
+SYN-2025-00782,2025-02-19,spontaneous,HCP,GB,53,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00782.,3
+SYN-2025-00783,2025-05-23,study,other,GB,83,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00783.,5
+SYN-2025-00784,2025-07-26,spontaneous,consumer,DE,2,F,recovered,serious,0,Synthetic narrative for SYN-2025-00784.,4
+SYN-2025-00785,2025-04-07,study,HCP,BR,75,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00785.,1
+SYN-2025-00786,2025-10-19,study,other,GB,85,F,recovered,serious,0,Synthetic narrative for SYN-2025-00786.,5
+SYN-2025-00787,2025-08-30,spontaneous,other,FR,60,M,unknown,non-serious,,Synthetic narrative for SYN-2025-00787.,6
+SYN-2025-00788,2025-05-06,study,consumer,GB,68,F,recovered,serious,0,Synthetic narrative for SYN-2025-00788.,4
+SYN-2025-00789,2025-08-13,study,HCP,DE,53,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00789.,4
+SYN-2025-00790,2025-03-28,literature,HCP,DE,14,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00790.,6
+SYN-2025-00791,2025-09-09,literature,other,DE,74,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00791.,5
+SYN-2025-00792,2025-04-24,study,HCP,BR,83,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00792.,4
+SYN-2025-00793,2025-05-30,study,consumer,US,76,M,fatal,non-serious,0,Synthetic narrative for SYN-2025-00793.,3
+SYN-2025-00794,2025-11-26,literature,other,US,69,F,fatal,serious,0,Synthetic narrative for SYN-2025-00794.,2
+SYN-2025-00795,2025-04-16,spontaneous,other,US,47,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00795.,4
+SYN-2025-00796,2025-09-26,study,HCP,DE,72,M,recovering,serious,1,Synthetic narrative for SYN-2025-00796.,1
+SYN-2025-00797,2025-04-01,study,HCP,JP,10,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00797.,5
+SYN-2025-00798,2025-04-27,spontaneous,consumer,GB,83,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00798.,2
+SYN-2025-00799,2025-02-12,literature,consumer,BR,3,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00799.,1
+SYN-2025-00800,2025-11-22,literature,consumer,JP,24,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00800.,5
+SYN-2025-00801,2025-06-03,literature,HCP,GB,25,F,fatal,serious,1,Synthetic narrative for SYN-2025-00801.,1
+SYN-2025-00802,2025-02-18,spontaneous,HCP,DE,66,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00802.,3
+SYN-2025-00803,2025-04-09,study,other,GB,55,F,unknown,serious,1,Synthetic narrative for SYN-2025-00803.,2
+SYN-2025-00804,2025-08-19,literature,HCP,FR,47,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00804.,4
+SYN-2025-00805,2025-04-14,literature,consumer,DE,73,M,recovered,serious,0,Synthetic narrative for SYN-2025-00805.,2
+SYN-2025-00806,2025-10-31,study,consumer,US,37,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00806.,1
+SYN-2025-00807,2025-06-25,literature,HCP,JP,11,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00807.,6
+SYN-2025-00808,2025-10-29,literature,other,BR,86,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00808.,5
+SYN-2025-00809,2025-01-12,study,consumer,GB,48,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00809.,6
+SYN-2025-00810,2025-08-28,study,consumer,DE,79,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00810.,2
+SYN-2025-00811,2025-07-22,study,consumer,IN,66,F,recovered,serious,0,Synthetic narrative for SYN-2025-00811.,5
+SYN-2025-00812,2025-09-30,study,other,US,11,F,unknown,serious,0,Synthetic narrative for SYN-2025-00812.,3
+SYN-2025-00813,2025-08-21,literature,other,DE,2,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00813.,1
+SYN-2025-00814,2025-08-07,study,consumer,JP,87,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00814.,5
+SYN-2025-00815,2025-03-17,spontaneous,HCP,BR,,M,recovering,serious,0,Synthetic narrative for SYN-2025-00815.,3
+SYN-2025-00816,2025-04-30,literature,HCP,GB,50,,unknown,serious,0,Synthetic narrative for SYN-2025-00816.,4
+SYN-2025-00817,2025-09-17,literature,other,BR,,F,recovered,serious,0,Synthetic narrative for SYN-2025-00817.,4
+SYN-2025-00818,2025-01-04,literature,consumer,DE,10,F,fatal,non-serious,0,Synthetic narrative for SYN-2025-00818.,6
+SYN-2025-00819,2025-02-13,literature,HCP,US,33,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00819.,5
+SYN-2025-00820,2025-05-31,spontaneous,other,US,87,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00820.,3
+SYN-2025-00821,2025-09-12,literature,other,DE,5,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00821.,3
+SYN-2025-00822,2025-03-15,spontaneous,HCP,IN,46,M,recovering,serious,0,Synthetic narrative for SYN-2025-00822.,1
+SYN-2025-00823,2025-06-09,literature,other,JP,14,F,recovering,serious,0,Synthetic narrative for SYN-2025-00823.,4
+SYN-2025-00824,2025-04-26,spontaneous,HCP,DE,25,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00824.,3
+SYN-2025-00825,2025-03-16,study,HCP,GB,27,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00825.,1
+SYN-2025-00826,2025-03-24,literature,HCP,JP,75,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00826.,4
+SYN-2025-00827,2025-05-15,study,consumer,DE,25,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00827.,3
+SYN-2025-00828,2025-02-19,spontaneous,other,US,14,M,recovered,serious,0,Synthetic narrative for SYN-2025-00828.,4
+SYN-2025-00829,2025-09-16,spontaneous,HCP,JP,47,M,recovered,serious,0,Synthetic narrative for SYN-2025-00829.,5
+SYN-2025-00830,2025-07-11,study,HCP,GB,21,F,recovering,serious,0,Synthetic narrative for SYN-2025-00830.,2
+SYN-2025-00831,2025-09-01,spontaneous,consumer,JP,73,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00831.,2
+SYN-2025-00832,2025-07-30,spontaneous,consumer,GB,22,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00832.,4
+SYN-2025-00833,2025-06-29,study,other,BR,88,M,recovered,serious,0,Synthetic narrative for SYN-2025-00833.,2
+SYN-2025-00834,2025-09-24,spontaneous,other,FR,40,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00834.,5
+SYN-2025-00835,2025-02-06,literature,HCP,JP,61,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00835.,5
+SYN-2025-00836,2025-11-05,study,HCP,GB,37,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00836.,3
+SYN-2025-00837,2025-09-06,study,consumer,BR,79,F,recovered,serious,0,Synthetic narrative for SYN-2025-00837.,5
+SYN-2025-00838,2025-10-22,study,consumer,GB,52,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00838.,3
+SYN-2025-00839,2025-09-25,literature,other,IN,29,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00839.,1
+SYN-2025-00840,2025-07-31,literature,consumer,US,37,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00840.,1
+SYN-2025-00841,2025-10-13,spontaneous,consumer,GB,13,F,recovered,serious,0,Synthetic narrative for SYN-2025-00841.,3
+SYN-2025-00842,2025-11-24,literature,consumer,DE,58,F,fatal,non-serious,0,Synthetic narrative for SYN-2025-00842.,2
+SYN-2025-00843,2025-02-27,study,consumer,GB,73,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00843.,4
+SYN-2025-00844,2025-02-17,literature,HCP,JP,45,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00844.,4
+SYN-2025-00845,2025-05-31,spontaneous,HCP,BR,21,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00845.,1
+SYN-2025-00846,2025-04-23,spontaneous,HCP,DE,33,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00846.,5
+SYN-2025-00847,2025-10-12,study,other,FR,82,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00847.,6
+SYN-2025-00848,2025-08-09,study,HCP,DE,91,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00848.,5
+SYN-2025-00849,2025-09-17,literature,other,JP,,M,recovered,serious,0,Synthetic narrative for SYN-2025-00849.,4
+SYN-2025-00850,2025-01-12,study,HCP,IN,89,F,recovering,serious,0,Synthetic narrative for SYN-2025-00850.,1
+SYN-2025-00851,2025-07-22,spontaneous,other,GB,67,F,recovered,serious,0,Synthetic narrative for SYN-2025-00851.,2
+SYN-2025-00852,2025-10-28,study,HCP,JP,26,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00852.,5
+SYN-2025-00853,2025-09-11,study,other,FR,54,F,recovered,serious,0,Synthetic narrative for SYN-2025-00853.,6
+SYN-2025-00854,2025-09-13,study,other,IN,45,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00854.,1
+SYN-2025-00855,2025-11-07,study,HCP,IN,43,F,recovered,serious,0,Synthetic narrative for SYN-2025-00855.,3
+SYN-2025-00856,2025-04-04,spontaneous,other,DE,75,M,recovering,serious,0,Synthetic narrative for SYN-2025-00856.,4
+SYN-2025-00857,2025-06-09,spontaneous,consumer,US,,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00857.,5
+SYN-2025-00858,2025-05-07,literature,HCP,DE,9,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00858.,6
+SYN-2025-00859,2025-02-16,study,other,US,38,F,recovering,serious,0,Synthetic narrative for SYN-2025-00859.,2
+SYN-2025-00860,2025-06-14,literature,other,JP,9,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00860.,2
+SYN-2025-00861,2025-10-20,spontaneous,HCP,DE,51,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00861.,3
+SYN-2025-00862,2025-08-11,spontaneous,HCP,FR,25,M,recovered,serious,0,Synthetic narrative for SYN-2025-00862.,6
+SYN-2025-00863,2025-04-16,literature,HCP,FR,31,F,recovered,serious,0,Synthetic narrative for SYN-2025-00863.,4
+SYN-2025-00864,2025-04-15,literature,consumer,DE,26,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00864.,3
+SYN-2025-00865,2025-04-25,literature,HCP,US,70,F,unknown,serious,0,Synthetic narrative for SYN-2025-00865.,2
+SYN-2025-00866,2025-02-25,literature,HCP,US,68,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00866.,4
+SYN-2025-00867,2025-04-05,literature,other,US,58,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00867.,6
+SYN-2025-00868,2025-06-12,literature,HCP,DE,61,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00868.,6
+SYN-2025-00869,2025-03-20,literature,HCP,GB,33,F,fatal,serious,1,Synthetic narrative for SYN-2025-00869.,5
+SYN-2025-00870,2025-07-09,spontaneous,other,IN,51,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00870.,2
+SYN-2025-00871,2025-09-01,study,HCP,JP,64,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00871.,3
+SYN-2025-00872,2025-03-31,literature,HCP,IN,60,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00872.,6
+SYN-2025-00873,2025-08-24,study,HCP,US,29,M,fatal,serious,1,Synthetic narrative for SYN-2025-00873.,5
+SYN-2025-00874,2025-02-25,study,consumer,IN,27,M,not recovered,serious,0,Synthetic narrative for SYN-2025-00874.,3
+SYN-2025-00875,2025-01-13,study,other,BR,21,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00875.,5
+SYN-2025-00876,2025-03-08,study,HCP,JP,14,M,recovering,serious,0,Synthetic narrative for SYN-2025-00876.,1
+SYN-2025-00877,2025-04-20,study,consumer,FR,45,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00877.,3
+SYN-2025-00878,2025-03-23,spontaneous,other,BR,82,F,recovering,serious,0,Synthetic narrative for SYN-2025-00878.,6
+SYN-2025-00879,2025-07-14,literature,consumer,BR,75,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00879.,4
+SYN-2025-00880,2025-10-18,spontaneous,HCP,US,81,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00880.,6
+SYN-2025-00881,2025-04-11,literature,HCP,BR,77,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00881.,2
+SYN-2025-00882,2025-03-27,literature,consumer,IN,36,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00882.,6
+SYN-2025-00883,2025-01-17,literature,consumer,US,62,F,recovering,serious,0,Synthetic narrative for SYN-2025-00883.,4
+SYN-2025-00884,2025-07-28,literature,consumer,DE,12,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00884.,6
+SYN-2025-00885,2025-02-24,spontaneous,HCP,GB,11,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00885.,6
+SYN-2025-00886,2025-02-06,study,consumer,GB,87,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00886.,5
+SYN-2025-00887,2025-03-13,spontaneous,HCP,FR,89,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00887.,2
+SYN-2025-00888,2025-06-14,literature,other,JP,25,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00888.,3
+SYN-2025-00889,2025-04-05,spontaneous,other,BR,26,M,recovered,serious,0,Synthetic narrative for SYN-2025-00889.,6
+SYN-2025-00890,2025-07-22,study,consumer,US,56,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00890.,3
+SYN-2025-00891,2025-05-09,literature,other,IN,81,F,recovered,serious,0,Synthetic narrative for SYN-2025-00891.,1
+SYN-2025-00892,2025-11-07,literature,consumer,JP,63,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00892.,4
+SYN-2025-00893,2025-10-28,literature,consumer,GB,61,F,recovering,serious,0,Synthetic narrative for SYN-2025-00893.,2
+SYN-2025-00894,2025-07-15,study,HCP,US,77,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00894.,2
+SYN-2025-00895,2025-09-12,literature,HCP,US,64,F,fatal,non-serious,0,Synthetic narrative for SYN-2025-00895.,4
+SYN-2025-00896,2025-01-31,literature,other,DE,20,M,recovered,serious,0,Synthetic narrative for SYN-2025-00896.,5
+SYN-2025-00897,2025-11-19,spontaneous,other,DE,45,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00897.,6
+SYN-2025-00898,2025-08-31,literature,other,FR,37,F,unknown,serious,1,Synthetic narrative for SYN-2025-00898.,5
+SYN-2025-00899,2025-10-31,spontaneous,consumer,BR,14,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00899.,2
+SYN-2025-00900,2025-09-28,study,consumer,IN,59,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00900.,2
+SYN-2025-00901,2025-01-31,study,consumer,BR,20,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00901.,3
+SYN-2025-00902,2025-10-02,study,HCP,DE,9,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00902.,5
+SYN-2025-00903,2025-07-12,literature,HCP,IN,85,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00903.,1
+SYN-2025-00904,2025-08-17,literature,consumer,DE,27,F,recovered,serious,0,Synthetic narrative for SYN-2025-00904.,3
+SYN-2025-00905,2025-10-10,study,HCP,JP,57,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00905.,4
+SYN-2025-00906,2025-01-18,study,HCP,JP,18,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00906.,1
+SYN-2025-00907,2025-02-22,literature,HCP,FR,45,M,unknown,serious,0,Synthetic narrative for SYN-2025-00907.,4
+SYN-2025-00908,2025-10-08,spontaneous,HCP,IN,84,M,fatal,serious,0,Synthetic narrative for SYN-2025-00908.,1
+SYN-2025-00909,2025-06-15,literature,consumer,IN,87,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00909.,5
+SYN-2025-00910,2025-10-29,study,HCP,BR,49,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00910.,4
+SYN-2025-00911,2025-01-04,spontaneous,HCP,GB,79,F,recovering,serious,0,Synthetic narrative for SYN-2025-00911.,3
+SYN-2025-00912,2025-04-15,spontaneous,HCP,GB,74,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00912.,6
+SYN-2025-00913,2025-08-26,literature,HCP,BR,5,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00913.,1
+SYN-2025-00914,2025-04-16,spontaneous,consumer,FR,73,F,unknown,serious,1,Synthetic narrative for SYN-2025-00914.,6
+SYN-2025-00915,2025-01-06,spontaneous,consumer,US,84,M,recovered,serious,0,Synthetic narrative for SYN-2025-00915.,4
+SYN-2025-00916,2025-03-03,spontaneous,HCP,IN,13,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00916.,4
+SYN-2025-00917,2025-03-20,literature,consumer,GB,61,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00917.,2
+SYN-2025-00918,2025-02-02,spontaneous,HCP,JP,59,M,recovering,serious,1,Synthetic narrative for SYN-2025-00918.,6
+SYN-2025-00919,2025-10-06,study,HCP,DE,83,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00919.,4
+SYN-2025-00920,2025-08-28,spontaneous,other,DE,19,F,unknown,serious,0,Synthetic narrative for SYN-2025-00920.,3
+SYN-2025-00921,2025-10-21,literature,HCP,BR,71,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00921.,5
+SYN-2025-00922,2025-10-09,literature,HCP,DE,49,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00922.,5
+SYN-2025-00923,2025-02-24,spontaneous,other,IN,66,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00923.,4
+SYN-2025-00924,2025-06-06,study,HCP,GB,26,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00924.,1
+SYN-2025-00925,2025-04-17,spontaneous,consumer,DE,86,F,recovered,serious,0,Synthetic narrative for SYN-2025-00925.,1
+SYN-2025-00926,2025-11-22,literature,consumer,DE,5,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00926.,6
+SYN-2025-00927,2025-02-20,study,consumer,IN,50,M,recovered,non-serious,,Synthetic narrative for SYN-2025-00927.,4
+SYN-2025-00928,2025-10-06,spontaneous,consumer,FR,45,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00928.,5
+SYN-2025-00929,2025-06-08,spontaneous,other,US,77,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00929.,5
+SYN-2025-00930,2025-04-03,study,HCP,DE,76,M,recovering,serious,0,Synthetic narrative for SYN-2025-00930.,6
+SYN-2025-00931,2025-05-29,spontaneous,HCP,FR,64,,recovered,serious,0,Synthetic narrative for SYN-2025-00931.,1
+SYN-2025-00932,2025-04-28,study,HCP,FR,65,F,not recovered,serious,1,Synthetic narrative for SYN-2025-00932.,6
+SYN-2025-00933,2025-08-12,study,consumer,FR,53,M,recovered,serious,0,Synthetic narrative for SYN-2025-00933.,2
+SYN-2025-00934,2025-10-07,study,HCP,BR,54,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00934.,5
+SYN-2025-00935,2025-03-17,spontaneous,HCP,BR,87,F,recovered,serious,0,Synthetic narrative for SYN-2025-00935.,5
+SYN-2025-00936,2025-09-03,spontaneous,HCP,FR,72,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00936.,2
+SYN-2025-00937,2025-03-26,spontaneous,consumer,FR,9,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00937.,1
+SYN-2025-00938,2025-04-09,spontaneous,other,US,63,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00938.,6
+SYN-2025-00939,2025-02-08,study,HCP,GB,84,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00939.,3
+SYN-2025-00940,2025-08-26,literature,consumer,BR,64,F,recovering,non-serious,,Synthetic narrative for SYN-2025-00940.,6
+SYN-2025-00941,2025-09-08,literature,other,BR,31,F,fatal,serious,1,Synthetic narrative for SYN-2025-00941.,3
+SYN-2025-00942,2025-11-10,study,other,BR,,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00942.,4
+SYN-2025-00943,2025-11-03,literature,HCP,FR,63,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00943.,5
+SYN-2025-00944,2025-03-05,literature,consumer,BR,76,F,recovered,serious,0,Synthetic narrative for SYN-2025-00944.,5
+SYN-2025-00945,2025-03-04,spontaneous,other,BR,36,M,recovered,serious,0,Synthetic narrative for SYN-2025-00945.,1
+SYN-2025-00946,2025-06-22,literature,other,DE,32,M,recovering,serious,1,Synthetic narrative for SYN-2025-00946.,1
+SYN-2025-00947,2025-09-06,literature,other,US,24,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00947.,3
+SYN-2025-00948,2025-06-07,spontaneous,HCP,GB,12,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00948.,6
+SYN-2025-00949,2025-07-16,study,consumer,FR,69,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00949.,3
+SYN-2025-00950,2025-11-07,study,other,FR,23,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00950.,2
+SYN-2025-00951,2025-07-27,spontaneous,other,BR,33,M,fatal,serious,1,Synthetic narrative for SYN-2025-00951.,4
+SYN-2025-00952,2025-08-17,literature,consumer,FR,22,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00952.,2
+SYN-2025-00953,2025-04-28,spontaneous,consumer,IN,69,F,recovering,serious,0,Synthetic narrative for SYN-2025-00953.,4
+SYN-2025-00954,2025-04-28,spontaneous,other,IN,75,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00954.,3
+SYN-2025-00955,2025-03-27,spontaneous,consumer,GB,24,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00955.,4
+SYN-2025-00956,2025-04-02,spontaneous,consumer,BR,4,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00956.,4
+SYN-2025-00957,2025-08-29,literature,other,GB,37,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00957.,2
+SYN-2025-00958,2025-02-26,literature,HCP,IN,38,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00958.,5
+SYN-2025-00959,2025-08-27,literature,other,FR,23,F,recovered,serious,0,Synthetic narrative for SYN-2025-00959.,2
+SYN-2025-00960,2025-04-12,literature,other,GB,19,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00960.,4
+SYN-2025-00961,2025-09-07,literature,HCP,US,20,M,recovering,serious,0,Synthetic narrative for SYN-2025-00961.,3
+SYN-2025-00962,2025-02-09,spontaneous,consumer,IN,47,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00962.,2
+SYN-2025-00963,2025-02-21,literature,HCP,FR,53,F,recovering,serious,1,Synthetic narrative for SYN-2025-00963.,5
+SYN-2025-00964,2025-08-13,study,other,IN,21,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00964.,3
+SYN-2025-00965,2025-01-23,literature,HCP,FR,72,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00965.,2
+SYN-2025-00966,2025-01-20,spontaneous,other,FR,16,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00966.,6
+SYN-2025-00967,2025-07-10,study,consumer,JP,87,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-00967.,5
+SYN-2025-00968,2025-08-11,study,consumer,IN,77,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00968.,3
+SYN-2025-00969,2025-04-25,literature,consumer,JP,53,F,recovered,serious,1,Synthetic narrative for SYN-2025-00969.,5
+SYN-2025-00970,2025-01-30,spontaneous,consumer,DE,17,F,recovering,serious,0,Synthetic narrative for SYN-2025-00970.,2
+SYN-2025-00971,2025-05-27,study,consumer,GB,12,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00971.,1
+SYN-2025-00972,2025-10-04,study,other,US,8,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00972.,4
+SYN-2025-00973,2025-05-30,spontaneous,HCP,BR,12,M,fatal,serious,1,Synthetic narrative for SYN-2025-00973.,5
+SYN-2025-00974,2025-03-12,study,other,IN,65,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00974.,6
+SYN-2025-00975,2025-06-23,literature,other,JP,53,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-00975.,2
+SYN-2025-00976,2025-03-21,spontaneous,consumer,US,21,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00976.,3
+SYN-2025-00977,2025-05-03,study,other,BR,40,M,unknown,serious,0,Synthetic narrative for SYN-2025-00977.,4
+SYN-2025-00978,2025-07-19,literature,consumer,US,43,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00978.,6
+SYN-2025-00979,2025-02-17,spontaneous,other,BR,65,F,unknown,serious,0,Synthetic narrative for SYN-2025-00979.,2
+SYN-2025-00980,2025-11-11,study,HCP,US,20,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00980.,6
+SYN-2025-00981,2025-08-11,study,consumer,IN,,F,recovering,serious,0,Synthetic narrative for SYN-2025-00981.,1
+SYN-2025-00982,2025-08-19,study,other,DE,52,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00982.,1
+SYN-2025-00983,2025-04-24,study,other,FR,4,F,recovered,serious,1,Synthetic narrative for SYN-2025-00983.,5
+SYN-2025-00984,2025-01-08,spontaneous,HCP,US,35,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00984.,6
+SYN-2025-00985,2025-03-25,study,other,IN,11,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00985.,1
+SYN-2025-00986,2025-05-19,literature,other,IN,63,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00986.,1
+SYN-2025-00987,2025-02-02,study,HCP,FR,82,F,not recovered,serious,0,Synthetic narrative for SYN-2025-00987.,1
+SYN-2025-00988,2025-04-19,study,other,IN,31,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00988.,5
+SYN-2025-00989,2025-11-25,study,consumer,IN,87,F,recovered,serious,0,Synthetic narrative for SYN-2025-00989.,6
+SYN-2025-00990,2025-03-10,study,other,GB,45,M,fatal,serious,1,Synthetic narrative for SYN-2025-00990.,5
+SYN-2025-00991,2025-03-12,spontaneous,other,DE,11,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00991.,3
+SYN-2025-00992,2025-04-05,spontaneous,consumer,GB,44,F,recovered,serious,0,Synthetic narrative for SYN-2025-00992.,1
+SYN-2025-00993,2025-10-09,literature,HCP,DE,55,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00993.,6
+SYN-2025-00994,2025-09-02,spontaneous,other,BR,33,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00994.,3
+SYN-2025-00995,2025-10-19,study,other,US,23,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-00995.,4
+SYN-2025-00996,2025-05-02,study,consumer,DE,19,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00996.,5
+SYN-2025-00997,2025-05-08,study,consumer,IN,16,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00997.,5
+SYN-2025-00998,2025-03-07,spontaneous,HCP,JP,7,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-00998.,2
+SYN-2025-00999,2025-07-22,spontaneous,other,US,16,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00999.,4
+SYN-2025-01000,2025-08-17,literature,other,BR,89,F,recovered,serious,1,Synthetic narrative for SYN-2025-01000.,4
+SYN-2025-01001,2025-09-08,literature,consumer,US,9,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01001.,6
+SYN-2025-01002,2025-07-31,literature,HCP,FR,69,M,recovered,serious,0,Synthetic narrative for SYN-2025-01002.,5
+SYN-2025-01003,2025-09-02,spontaneous,other,FR,51,M,recovered,serious,0,Synthetic narrative for SYN-2025-01003.,5
+SYN-2025-01004,2025-01-11,spontaneous,other,BR,80,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01004.,6
+SYN-2025-01005,2025-01-11,literature,HCP,US,15,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01005.,6
+SYN-2025-01006,2025-05-20,study,other,BR,47,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01006.,4
+SYN-2025-01007,2025-06-16,study,consumer,FR,31,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01007.,5
+SYN-2025-01008,2025-10-17,literature,other,JP,11,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01008.,6
+SYN-2025-01009,2025-04-20,study,consumer,IN,37,F,recovered,serious,0,Synthetic narrative for SYN-2025-01009.,2
+SYN-2025-01010,2025-01-23,study,other,IN,64,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01010.,4
+SYN-2025-01011,2025-09-15,literature,consumer,GB,59,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01011.,1
+SYN-2025-01012,2025-05-21,spontaneous,HCP,GB,28,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01012.,2
+SYN-2025-01013,2025-08-19,study,HCP,DE,82,F,not recovered,serious,0,Synthetic narrative for SYN-2025-01013.,6
+SYN-2025-01014,2025-03-29,spontaneous,HCP,US,11,M,recovered,serious,0,Synthetic narrative for SYN-2025-01014.,4
+SYN-2025-01015,2025-08-20,literature,consumer,US,80,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01015.,3
+SYN-2025-01016,2025-04-20,literature,HCP,GB,76,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01016.,6
+SYN-2025-01017,2025-10-25,spontaneous,HCP,US,8,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01017.,2
+SYN-2025-01018,2025-05-14,literature,HCP,US,30,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01018.,5
+SYN-2025-01019,2025-08-05,literature,consumer,IN,6,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01019.,1
+SYN-2025-01020,2025-11-23,spontaneous,consumer,GB,70,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01020.,1
+SYN-2025-01021,2025-03-18,literature,consumer,DE,22,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01021.,5
+SYN-2025-01022,2025-11-15,literature,HCP,IN,,M,recovering,non-serious,,Synthetic narrative for SYN-2025-01022.,1
+SYN-2025-01023,2025-07-05,literature,HCP,GB,36,M,recovered,serious,0,Synthetic narrative for SYN-2025-01023.,3
+SYN-2025-01024,2025-11-17,study,other,FR,81,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01024.,1
+SYN-2025-01025,2025-02-03,literature,other,IN,73,M,fatal,non-serious,0,Synthetic narrative for SYN-2025-01025.,3
+SYN-2025-01026,2025-08-31,spontaneous,other,JP,10,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01026.,3
+SYN-2025-01027,2025-02-03,spontaneous,other,BR,84,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01027.,4
+SYN-2025-01028,2025-05-05,spontaneous,HCP,DE,34,M,recovering,serious,0,Synthetic narrative for SYN-2025-01028.,4
+SYN-2025-01029,2025-04-06,study,other,US,39,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01029.,6
+SYN-2025-01030,2025-07-13,study,other,IN,30,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01030.,3
+SYN-2025-01031,2025-06-19,literature,HCP,DE,89,M,recovering,serious,0,Synthetic narrative for SYN-2025-01031.,3
+SYN-2025-01032,2025-07-22,literature,other,FR,17,M,not recovered,serious,0,Synthetic narrative for SYN-2025-01032.,5
+SYN-2025-01033,2025-01-21,study,other,FR,43,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01033.,1
+SYN-2025-01034,2025-04-05,spontaneous,consumer,GB,55,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01034.,5
+SYN-2025-01035,2025-07-13,literature,other,IN,55,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01035.,5
+SYN-2025-01036,2025-11-09,spontaneous,other,JP,75,F,recovering,serious,0,Synthetic narrative for SYN-2025-01036.,1
+SYN-2025-01037,2025-07-28,spontaneous,consumer,DE,44,F,fatal,serious,1,Synthetic narrative for SYN-2025-01037.,4
+SYN-2025-01038,2025-03-08,literature,other,IN,45,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01038.,4
+SYN-2025-01039,2025-01-24,spontaneous,HCP,US,9,M,recovered,serious,0,Synthetic narrative for SYN-2025-01039.,3
+SYN-2025-01040,2025-02-07,literature,consumer,DE,8,F,not recovered,serious,0,Synthetic narrative for SYN-2025-01040.,5
+SYN-2025-01041,2025-08-06,literature,consumer,JP,7,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01041.,2
+SYN-2025-01042,2025-06-02,study,HCP,FR,7,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01042.,2
+SYN-2025-01043,2025-02-22,study,HCP,GB,39,F,recovered,serious,1,Synthetic narrative for SYN-2025-01043.,5
+SYN-2025-01044,2025-11-16,study,other,BR,78,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01044.,1
+SYN-2025-01045,2025-10-02,spontaneous,consumer,BR,15,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01045.,1
+SYN-2025-01046,2025-04-08,literature,consumer,BR,73,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01046.,4
+SYN-2025-01047,2025-08-31,spontaneous,other,FR,24,M,not recovered,serious,0,Synthetic narrative for SYN-2025-01047.,3
+SYN-2025-01048,2025-05-05,literature,HCP,DE,54,M,recovered,serious,0,Synthetic narrative for SYN-2025-01048.,2
+SYN-2025-01049,2025-08-11,spontaneous,HCP,IN,,F,recovered,serious,0,Synthetic narrative for SYN-2025-01049.,4
+SYN-2025-01050,2025-04-09,study,consumer,JP,7,,not recovered,serious,0,Synthetic narrative for SYN-2025-01050.,2
+SYN-2025-01051,2025-03-01,spontaneous,HCP,IN,50,M,recovered,serious,1,Synthetic narrative for SYN-2025-01051.,5
+SYN-2025-01052,2025-11-19,study,HCP,IN,49,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01052.,6
+SYN-2025-01053,2025-09-11,study,consumer,US,53,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01053.,6
+SYN-2025-01054,2025-01-10,study,consumer,FR,8,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01054.,5
+SYN-2025-01055,2025-01-12,literature,HCP,IN,18,F,fatal,serious,1,Synthetic narrative for SYN-2025-01055.,3
+SYN-2025-01056,2025-08-26,spontaneous,HCP,FR,16,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01056.,4
+SYN-2025-01057,2025-08-28,spontaneous,HCP,FR,11,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01057.,3
+SYN-2025-01058,2025-03-28,study,HCP,GB,14,F,recovered,serious,0,Synthetic narrative for SYN-2025-01058.,3
+SYN-2025-01059,2025-03-14,spontaneous,other,IN,64,M,fatal,serious,1,Synthetic narrative for SYN-2025-01059.,1
+SYN-2025-01060,2025-04-30,literature,consumer,IN,45,M,recovering,serious,1,Synthetic narrative for SYN-2025-01060.,5
+SYN-2025-01061,2025-07-26,spontaneous,consumer,GB,2,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01061.,5
+SYN-2025-01062,2025-11-19,study,other,DE,3,F,unknown,serious,0,Synthetic narrative for SYN-2025-01062.,5
+SYN-2025-01063,2025-09-25,study,consumer,FR,78,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01063.,5
+SYN-2025-01064,2025-01-09,study,other,US,86,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01064.,6
+SYN-2025-01065,2025-11-09,literature,consumer,JP,71,F,recovered,serious,0,Synthetic narrative for SYN-2025-01065.,1
+SYN-2025-01066,2025-08-18,spontaneous,HCP,BR,59,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01066.,4
+SYN-2025-01067,2025-11-18,study,other,FR,66,F,recovering,serious,0,Synthetic narrative for SYN-2025-01067.,6
+SYN-2025-01068,2025-09-26,spontaneous,consumer,IN,91,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01068.,1
+SYN-2025-01069,2025-11-14,study,HCP,GB,45,F,fatal,serious,1,Synthetic narrative for SYN-2025-01069.,3
+SYN-2025-01070,2025-06-30,spontaneous,other,BR,75,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01070.,4
+SYN-2025-01071,2025-07-27,spontaneous,other,GB,45,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01071.,2
+SYN-2025-01072,2025-10-22,literature,other,BR,89,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01072.,1
+SYN-2025-01073,2025-07-20,literature,consumer,GB,73,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01073.,1
+SYN-2025-01074,2025-05-28,spontaneous,other,BR,75,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01074.,1
+SYN-2025-01075,2025-06-20,literature,HCP,FR,41,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01075.,3
+SYN-2025-01076,2025-06-17,study,HCP,GB,55,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01076.,6
+SYN-2025-01077,2025-01-24,study,other,GB,15,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01077.,1
+SYN-2025-01078,2025-08-22,literature,other,IN,79,M,recovering,serious,0,Synthetic narrative for SYN-2025-01078.,4
+SYN-2025-01079,2025-07-25,literature,consumer,IN,43,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01079.,4
+SYN-2025-01080,2025-06-02,study,consumer,BR,82,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01080.,6
+SYN-2025-01081,2025-09-15,study,consumer,DE,5,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01081.,1
+SYN-2025-01082,2025-06-07,spontaneous,HCP,US,84,M,fatal,non-serious,0,Synthetic narrative for SYN-2025-01082.,3
+SYN-2025-01083,2025-01-03,spontaneous,other,IN,38,F,recovering,serious,1,Synthetic narrative for SYN-2025-01083.,3
+SYN-2025-01084,2025-04-24,literature,other,FR,21,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01084.,2
+SYN-2025-01085,2025-05-28,spontaneous,other,BR,15,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01085.,2
+SYN-2025-01086,2025-11-07,spontaneous,HCP,FR,3,M,recovered,serious,0,Synthetic narrative for SYN-2025-01086.,5
+SYN-2025-01087,2025-06-26,study,HCP,JP,60,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01087.,2
+SYN-2025-01088,2025-06-14,spontaneous,consumer,US,75,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01088.,3
+SYN-2025-01089,2025-08-21,literature,HCP,BR,,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01089.,1
+SYN-2025-01090,2025-08-23,study,other,US,5,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01090.,2
+SYN-2025-01091,2025-07-30,study,HCP,JP,40,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01091.,5
+SYN-2025-01092,2025-07-06,literature,other,DE,36,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01092.,1
+SYN-2025-01093,2025-07-21,literature,other,GB,65,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01093.,2
+SYN-2025-01094,2025-04-06,literature,other,FR,16,M,recovered,serious,1,Synthetic narrative for SYN-2025-01094.,4
+SYN-2025-01095,2025-01-15,study,HCP,BR,26,M,recovered,non-serious,,Synthetic narrative for SYN-2025-01095.,1
+SYN-2025-01096,2025-09-15,study,other,JP,92,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01096.,6
+SYN-2025-01097,2025-05-02,spontaneous,HCP,IN,37,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01097.,2
+SYN-2025-01098,2025-10-21,spontaneous,other,BR,13,M,recovered,serious,0,Synthetic narrative for SYN-2025-01098.,2
+SYN-2025-01099,2025-02-17,spontaneous,other,GB,27,M,recovering,serious,0,Synthetic narrative for SYN-2025-01099.,5
+SYN-2025-01100,2025-03-16,spontaneous,HCP,IN,89,F,recovered,serious,0,Synthetic narrative for SYN-2025-01100.,4
+SYN-2025-01101,2025-03-01,spontaneous,HCP,BR,6,F,unknown,serious,0,Synthetic narrative for SYN-2025-01101.,2
+SYN-2025-01102,2025-01-19,study,HCP,JP,24,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01102.,6
+SYN-2025-01103,2025-05-25,study,consumer,JP,69,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01103.,3
+SYN-2025-01104,2025-03-18,study,HCP,JP,48,F,not recovered,serious,0,Synthetic narrative for SYN-2025-01104.,6
+SYN-2025-01105,2025-10-19,spontaneous,HCP,US,60,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01105.,2
+SYN-2025-01106,2025-07-03,spontaneous,consumer,IN,21,M,fatal,serious,1,Synthetic narrative for SYN-2025-01106.,2
+SYN-2025-01107,2025-10-13,literature,other,JP,12,F,recovering,serious,0,Synthetic narrative for SYN-2025-01107.,4
+SYN-2025-01108,2025-06-25,study,HCP,US,91,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01108.,1
+SYN-2025-01109,2025-01-09,study,consumer,DE,56,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01109.,5
+SYN-2025-01110,2025-10-30,literature,consumer,GB,15,M,unknown,serious,0,Synthetic narrative for SYN-2025-01110.,3
+SYN-2025-01111,2025-01-20,literature,consumer,GB,13,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01111.,2
+SYN-2025-01112,2025-01-07,spontaneous,other,IN,45,M,recovered,serious,0,Synthetic narrative for SYN-2025-01112.,4
+SYN-2025-01113,2025-08-25,literature,consumer,BR,37,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01113.,3
+SYN-2025-01114,2025-01-09,study,consumer,FR,56,F,fatal,non-serious,0,Synthetic narrative for SYN-2025-01114.,5
+SYN-2025-01115,2025-04-15,spontaneous,other,FR,22,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01115.,3
+SYN-2025-01116,2025-03-18,spontaneous,other,GB,62,M,recovered,serious,0,Synthetic narrative for SYN-2025-01116.,1
+SYN-2025-01117,2025-11-17,study,consumer,JP,61,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01117.,3
+SYN-2025-01118,2025-05-15,study,other,GB,92,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01118.,5
+SYN-2025-01119,2025-02-03,study,HCP,GB,77,F,recovering,serious,0,Synthetic narrative for SYN-2025-01119.,6
+SYN-2025-01120,2025-02-03,literature,consumer,BR,73,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01120.,1
+SYN-2025-01121,2025-03-18,study,consumer,US,31,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01121.,3
+SYN-2025-01122,2025-09-21,study,consumer,GB,3,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01122.,6
+SYN-2025-01123,2025-08-28,spontaneous,consumer,IN,22,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01123.,6
+SYN-2025-01124,2025-02-12,study,other,BR,76,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01124.,2
+SYN-2025-01125,2025-01-12,study,HCP,GB,11,F,unknown,serious,0,Synthetic narrative for SYN-2025-01125.,3
+SYN-2025-01126,2025-09-17,spontaneous,consumer,BR,7,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01126.,4
+SYN-2025-01127,2025-02-17,study,consumer,IN,84,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01127.,2
+SYN-2025-01128,2025-11-04,study,consumer,JP,83,M,recovered,serious,0,Synthetic narrative for SYN-2025-01128.,3
+SYN-2025-01129,2025-01-23,study,other,BR,30,F,recovered,serious,1,Synthetic narrative for SYN-2025-01129.,6
+SYN-2025-01130,2025-04-04,study,other,DE,80,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01130.,4
+SYN-2025-01131,2025-05-16,spontaneous,consumer,IN,,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01131.,1
+SYN-2025-01132,2025-10-07,literature,other,FR,70,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01132.,5
+SYN-2025-01133,2025-05-13,literature,other,BR,10,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01133.,1
+SYN-2025-01134,2025-06-03,study,HCP,DE,86,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01134.,2
+SYN-2025-01135,2025-04-20,spontaneous,HCP,DE,43,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01135.,4
+SYN-2025-01136,2025-07-04,study,HCP,GB,26,F,fatal,serious,1,Synthetic narrative for SYN-2025-01136.,3
+SYN-2025-01137,2025-05-13,study,other,JP,2,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01137.,4
+SYN-2025-01138,2025-05-20,spontaneous,HCP,GB,43,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01138.,4
+SYN-2025-01139,2025-08-05,study,consumer,JP,81,F,recovering,serious,0,Synthetic narrative for SYN-2025-01139.,3
+SYN-2025-01140,2025-06-24,spontaneous,other,US,78,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01140.,1
+SYN-2025-01141,2025-07-15,literature,other,JP,9,M,recovering,serious,0,Synthetic narrative for SYN-2025-01141.,5
+SYN-2025-01142,2025-09-21,literature,HCP,IN,5,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01142.,2
+SYN-2025-01143,2025-01-25,literature,other,GB,73,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01143.,4
+SYN-2025-01144,2025-06-17,literature,consumer,FR,48,F,not recovered,serious,0,Synthetic narrative for SYN-2025-01144.,4
+SYN-2025-01145,2025-08-06,literature,HCP,GB,83,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01145.,4
+SYN-2025-01146,2025-02-25,spontaneous,HCP,JP,88,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01146.,2
+SYN-2025-01147,2025-03-19,literature,consumer,FR,19,F,recovering,serious,0,Synthetic narrative for SYN-2025-01147.,5
+SYN-2025-01148,2025-02-17,study,consumer,IN,,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01148.,1
+SYN-2025-01149,2025-09-11,literature,consumer,GB,3,F,recovering,serious,0,Synthetic narrative for SYN-2025-01149.,4
+SYN-2025-01150,2025-06-25,study,HCP,FR,72,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01150.,6
+SYN-2025-01151,2025-09-21,spontaneous,other,DE,34,F,recovering,serious,0,Synthetic narrative for SYN-2025-01151.,3
+SYN-2025-01152,2025-05-27,spontaneous,HCP,US,26,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01152.,6
+SYN-2025-01153,2025-11-14,spontaneous,other,DE,84,M,not recovered,serious,0,Synthetic narrative for SYN-2025-01153.,4
+SYN-2025-01154,2025-01-07,spontaneous,HCP,DE,44,M,recovered,non-serious,,Synthetic narrative for SYN-2025-01154.,1
+SYN-2025-01155,2025-11-16,study,other,JP,15,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01155.,6
+SYN-2025-01156,2025-02-04,study,consumer,DE,35,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01156.,1
+SYN-2025-01157,2025-11-05,study,other,GB,87,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01157.,2
+SYN-2025-01158,2025-10-02,study,other,BR,56,M,fatal,serious,1,Synthetic narrative for SYN-2025-01158.,6
+SYN-2025-01159,2025-09-03,study,other,BR,50,F,recovered,serious,1,Synthetic narrative for SYN-2025-01159.,2
+SYN-2025-01160,2025-03-25,spontaneous,other,JP,72,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01160.,1
+SYN-2025-01161,2025-04-18,spontaneous,HCP,IN,16,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01161.,2
+SYN-2025-01162,2025-08-11,study,other,JP,73,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01162.,6
+SYN-2025-01163,2025-10-08,spontaneous,consumer,IN,32,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01163.,3
+SYN-2025-01164,2025-09-19,study,HCP,US,42,F,fatal,serious,0,Synthetic narrative for SYN-2025-01164.,4
+SYN-2025-01165,2025-07-26,literature,other,BR,50,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01165.,1
+SYN-2025-01166,2025-07-19,literature,consumer,DE,13,M,unknown,serious,0,Synthetic narrative for SYN-2025-01166.,6
+SYN-2025-01167,2025-11-11,study,other,IN,49,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01167.,4
+SYN-2025-01168,2025-10-01,spontaneous,other,US,71,F,recovering,serious,0,Synthetic narrative for SYN-2025-01168.,5
+SYN-2025-01169,2025-04-03,spontaneous,other,BR,32,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01169.,1
+SYN-2025-01170,2025-07-03,spontaneous,consumer,IN,40,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01170.,5
+SYN-2025-01171,2025-02-07,literature,consumer,DE,92,M,recovered,serious,0,Synthetic narrative for SYN-2025-01171.,6
+SYN-2025-01172,2025-05-24,spontaneous,HCP,US,79,F,recovered,serious,0,Synthetic narrative for SYN-2025-01172.,3
+SYN-2025-01173,2025-07-07,study,consumer,DE,64,M,recovering,serious,0,Synthetic narrative for SYN-2025-01173.,3
+SYN-2025-01174,2025-09-12,literature,HCP,JP,45,F,recovered,serious,0,Synthetic narrative for SYN-2025-01174.,3
+SYN-2025-01175,2025-10-14,literature,other,JP,68,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01175.,2
+SYN-2025-01176,2025-02-16,study,consumer,IN,63,M,unknown,serious,0,Synthetic narrative for SYN-2025-01176.,1
+SYN-2025-01177,2025-08-26,spontaneous,other,IN,48,M,recovered,serious,0,Synthetic narrative for SYN-2025-01177.,4
+SYN-2025-01178,2025-01-03,literature,other,JP,43,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01178.,2
+SYN-2025-01179,2025-05-12,study,other,BR,20,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01179.,2
+SYN-2025-01180,2025-02-06,study,other,BR,53,M,recovered,serious,0,Synthetic narrative for SYN-2025-01180.,6
+SYN-2025-01181,2025-08-13,literature,other,IN,53,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01181.,5
+SYN-2025-01182,2025-08-08,literature,consumer,BR,66,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01182.,5
+SYN-2025-01183,2025-04-27,spontaneous,other,IN,44,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01183.,1
+SYN-2025-01184,2025-01-26,literature,HCP,US,74,M,recovered,serious,0,Synthetic narrative for SYN-2025-01184.,6
+SYN-2025-01185,2025-01-22,spontaneous,HCP,IN,14,F,fatal,serious,1,Synthetic narrative for SYN-2025-01185.,5
+SYN-2025-01186,2025-08-16,spontaneous,consumer,JP,81,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01186.,2
+SYN-2025-01187,2025-02-12,literature,HCP,IN,22,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01187.,6
+SYN-2025-01188,2025-04-04,literature,other,BR,45,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01188.,4
+SYN-2025-01189,2025-04-08,study,other,DE,84,M,not recovered,serious,0,Synthetic narrative for SYN-2025-01189.,2
+SYN-2025-01190,2025-04-15,spontaneous,HCP,FR,7,F,recovered,serious,0,Synthetic narrative for SYN-2025-01190.,1
+SYN-2025-01191,2025-10-07,literature,HCP,IN,48,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01191.,1
+SYN-2025-01192,2025-09-07,study,consumer,GB,72,M,recovered,serious,0,Synthetic narrative for SYN-2025-01192.,1
+SYN-2025-01193,2025-09-03,study,HCP,BR,38,F,unknown,serious,0,Synthetic narrative for SYN-2025-01193.,5
+SYN-2025-01194,2025-06-21,spontaneous,HCP,FR,29,F,recovered,serious,0,Synthetic narrative for SYN-2025-01194.,3
+SYN-2025-01195,2025-04-05,study,HCP,US,30,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01195.,3
+SYN-2025-01196,2025-01-17,study,HCP,DE,33,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01196.,6
+SYN-2025-01197,2025-05-10,literature,consumer,FR,30,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01197.,5
+SYN-2025-01198,2025-06-21,study,HCP,IN,23,F,recovering,serious,,Synthetic narrative for SYN-2025-01198.,3
+SYN-2025-01199,2025-02-09,literature,HCP,IN,46,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01199.,2
+SYN-2025-01200,2025-04-07,study,other,US,10,F,not recovered,serious,0,Synthetic narrative for SYN-2025-01200.,5
+SYN-2025-01201,2025-02-24,spontaneous,other,BR,42,F,recovering,serious,0,Synthetic narrative for SYN-2025-01201.,6
+SYN-2025-01202,2025-05-02,spontaneous,other,BR,63,M,fatal,serious,1,Synthetic narrative for SYN-2025-01202.,5
+SYN-2025-01203,2025-03-28,spontaneous,other,GB,31,M,fatal,serious,1,Synthetic narrative for SYN-2025-01203.,6
+SYN-2025-01204,2025-09-26,study,other,JP,,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01204.,6
+SYN-2025-01205,2025-05-22,literature,HCP,JP,15,M,recovered,serious,0,Synthetic narrative for SYN-2025-01205.,3
+SYN-2025-01206,2025-06-26,literature,consumer,FR,76,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01206.,5
+SYN-2025-01207,2025-03-24,spontaneous,other,JP,69,M,recovering,serious,0,Synthetic narrative for SYN-2025-01207.,1
+SYN-2025-01208,2025-03-02,study,consumer,GB,55,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01208.,4
+SYN-2025-01209,2025-07-21,study,consumer,GB,34,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01209.,6
+SYN-2025-01210,2025-04-26,literature,HCP,FR,26,M,recovering,serious,0,Synthetic narrative for SYN-2025-01210.,2
+SYN-2025-01211,2025-05-11,study,consumer,JP,73,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01211.,3
+SYN-2025-01212,2025-09-21,study,other,BR,14,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01212.,2
+SYN-2025-01213,2025-04-23,study,consumer,FR,25,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01213.,6
+SYN-2025-01214,2025-05-01,spontaneous,other,US,11,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01214.,6
+SYN-2025-01215,2025-01-15,literature,other,BR,88,F,not recovered,serious,0,Synthetic narrative for SYN-2025-01215.,4
+SYN-2025-01216,2025-11-22,literature,other,FR,36,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01216.,4
+SYN-2025-01217,2025-08-09,literature,consumer,IN,70,M,recovered,serious,0,Synthetic narrative for SYN-2025-01217.,5
+SYN-2025-01218,2025-11-02,literature,HCP,IN,32,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01218.,4
+SYN-2025-01219,2025-07-08,literature,HCP,JP,35,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01219.,2
+SYN-2025-01220,2025-04-20,study,HCP,IN,70,M,fatal,serious,1,Synthetic narrative for SYN-2025-01220.,4
+SYN-2025-01221,2025-06-12,study,HCP,FR,66,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01221.,3
+SYN-2025-01222,2025-02-27,study,HCP,JP,69,F,fatal,non-serious,0,Synthetic narrative for SYN-2025-01222.,3
+SYN-2025-01223,2025-08-25,literature,HCP,US,61,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01223.,1
+SYN-2025-01224,2025-01-24,spontaneous,HCP,DE,43,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01224.,1
+SYN-2025-01225,2025-08-26,spontaneous,other,JP,17,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01225.,4
+SYN-2025-01226,2025-03-04,study,consumer,US,5,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01226.,5
+SYN-2025-01227,2025-03-07,study,HCP,US,20,M,fatal,non-serious,0,Synthetic narrative for SYN-2025-01227.,2
+SYN-2025-01228,2025-11-05,study,other,GB,30,F,fatal,non-serious,0,Synthetic narrative for SYN-2025-01228.,2
+SYN-2025-01229,2025-08-07,spontaneous,HCP,,60,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01229.,5
+SYN-2025-01230,2025-09-12,spontaneous,HCP,IN,64,,recovered,non-serious,0,Synthetic narrative for SYN-2025-01230.,2
+SYN-2025-01231,2025-10-14,literature,other,GB,82,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01231.,6
+SYN-2025-01232,2025-09-02,spontaneous,other,US,20,M,recovered,serious,0,Synthetic narrative for SYN-2025-01232.,6
+SYN-2025-01233,2025-06-27,study,other,JP,82,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01233.,2
+SYN-2025-01234,2025-07-13,literature,other,IN,51,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01234.,6
+SYN-2025-01235,2025-02-28,literature,HCP,GB,32,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01235.,4
+SYN-2025-01236,2025-06-06,literature,HCP,FR,86,M,fatal,serious,1,Synthetic narrative for SYN-2025-01236.,5
+SYN-2025-01237,2025-09-01,spontaneous,other,JP,10,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01237.,1
+SYN-2025-01238,2025-02-09,spontaneous,other,JP,13,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01238.,5
+SYN-2025-01239,2025-10-08,spontaneous,HCP,DE,23,F,not recovered,serious,0,Synthetic narrative for SYN-2025-01239.,2
+SYN-2025-01240,2025-03-18,literature,other,FR,61,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01240.,4
+SYN-2025-01241,2025-02-07,spontaneous,HCP,FR,85,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01241.,6
+SYN-2025-01242,2025-10-23,study,HCP,JP,89,F,recovered,serious,0,Synthetic narrative for SYN-2025-01242.,2
+SYN-2025-01243,2025-04-04,spontaneous,consumer,GB,5,F,recovered,serious,0,Synthetic narrative for SYN-2025-01243.,4
+SYN-2025-01244,2025-09-03,study,consumer,FR,41,F,recovered,serious,0,Synthetic narrative for SYN-2025-01244.,5
+SYN-2025-01245,2025-02-15,study,HCP,DE,44,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01245.,1
+SYN-2025-01246,2025-06-11,study,consumer,BR,25,F,unknown,serious,0,Synthetic narrative for SYN-2025-01246.,4
+SYN-2025-01247,2025-01-26,spontaneous,other,US,61,F,recovered,serious,0,Synthetic narrative for SYN-2025-01247.,6
+SYN-2025-01248,2025-11-10,literature,consumer,GB,35,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01248.,6
+SYN-2025-01249,2025-05-12,study,other,US,79,M,recovering,serious,0,Synthetic narrative for SYN-2025-01249.,6
+SYN-2025-01250,2025-01-09,spontaneous,HCP,US,8,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01250.,5
+SYN-2025-01251,2025-09-02,study,other,GB,36,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01251.,2
+SYN-2025-01252,2025-02-01,study,consumer,US,38,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01252.,3
+SYN-2025-01253,2025-05-06,literature,consumer,IN,20,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01253.,5
+SYN-2025-01254,2025-07-02,literature,consumer,GB,47,F,fatal,non-serious,0,Synthetic narrative for SYN-2025-01254.,2
+SYN-2025-01255,2025-08-30,literature,other,DE,72,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01255.,2
+SYN-2025-01256,2025-10-09,literature,HCP,JP,,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01256.,2
+SYN-2025-01257,2025-05-30,literature,HCP,JP,59,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01257.,5
+SYN-2025-01258,2025-10-10,study,consumer,FR,,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01258.,2
+SYN-2025-01259,2025-05-15,spontaneous,HCP,US,70,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01259.,1
+SYN-2025-01260,2025-11-09,spontaneous,HCP,US,19,M,not recovered,serious,0,Synthetic narrative for SYN-2025-01260.,5
+SYN-2025-01261,2025-04-12,literature,consumer,DE,3,F,recovered,serious,0,Synthetic narrative for SYN-2025-01261.,4
+SYN-2025-01262,2025-01-30,spontaneous,HCP,JP,,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01262.,4
+SYN-2025-01263,2025-04-21,literature,HCP,GB,76,M,recovering,serious,0,Synthetic narrative for SYN-2025-01263.,1
+SYN-2025-01264,2025-01-30,study,consumer,JP,15,F,recovering,serious,0,Synthetic narrative for SYN-2025-01264.,6
+SYN-2025-01265,2025-05-16,literature,HCP,GB,88,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01265.,6
+SYN-2025-01266,2025-02-02,study,other,DE,51,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01266.,5
+SYN-2025-01267,2025-03-17,spontaneous,HCP,US,12,M,recovered,serious,0,Synthetic narrative for SYN-2025-01267.,1
+SYN-2025-01268,2025-08-21,study,HCP,DE,15,F,unknown,serious,0,Synthetic narrative for SYN-2025-01268.,6
+SYN-2025-01269,2025-07-18,spontaneous,HCP,IN,50,M,recovered,serious,1,Synthetic narrative for SYN-2025-01269.,4
+SYN-2025-01270,2025-04-14,study,consumer,BR,78,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01270.,1
+SYN-2025-01271,2025-06-28,literature,consumer,,91,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01271.,4
+SYN-2025-01272,2025-11-03,literature,consumer,DE,23,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01272.,3
+SYN-2025-01273,2025-06-28,study,consumer,BR,22,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01273.,5
+SYN-2025-01274,2025-06-15,study,other,BR,53,M,recovered,serious,0,Synthetic narrative for SYN-2025-01274.,4
+SYN-2025-01275,2025-02-08,study,other,DE,14,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01275.,2
+SYN-2025-01276,2025-10-03,study,HCP,IN,84,M,fatal,serious,0,Synthetic narrative for SYN-2025-01276.,2
+SYN-2025-01277,2025-07-10,literature,consumer,IN,15,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01277.,5
+SYN-2025-01278,2025-10-03,study,HCP,IN,51,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01278.,5
+SYN-2025-01279,2025-11-23,study,consumer,JP,53,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01279.,4
+SYN-2025-01280,2025-08-11,spontaneous,other,FR,20,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01280.,1
+SYN-2025-01281,2025-05-26,spontaneous,consumer,JP,64,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01281.,1
+SYN-2025-01282,2025-07-28,study,other,IN,85,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01282.,5
+SYN-2025-01283,2025-10-09,spontaneous,other,JP,23,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01283.,1
+SYN-2025-01284,2025-03-24,spontaneous,HCP,DE,82,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01284.,3
+SYN-2025-01285,2025-09-29,literature,other,US,86,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01285.,1
+SYN-2025-01286,2025-08-12,study,consumer,JP,28,M,fatal,non-serious,0,Synthetic narrative for SYN-2025-01286.,4
+SYN-2025-01287,2025-07-23,spontaneous,HCP,IN,26,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01287.,6
+SYN-2025-01288,2025-04-26,study,HCP,DE,25,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01288.,6
+SYN-2025-01289,2025-01-11,study,consumer,GB,76,M,recovered,serious,1,Synthetic narrative for SYN-2025-01289.,1
+SYN-2025-01290,2025-08-28,study,HCP,DE,77,F,unknown,serious,0,Synthetic narrative for SYN-2025-01290.,5
+SYN-2025-01291,2025-01-09,study,consumer,GB,23,F,not recovered,serious,0,Synthetic narrative for SYN-2025-01291.,5
+SYN-2025-01292,2025-11-18,study,HCP,FR,36,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01292.,2
+SYN-2025-01293,2025-10-30,spontaneous,other,GB,78,F,recovered,serious,0,Synthetic narrative for SYN-2025-01293.,3
+SYN-2025-01294,2025-02-27,study,consumer,US,53,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01294.,4
+SYN-2025-01295,2025-05-29,literature,HCP,DE,23,M,recovering,serious,0,Synthetic narrative for SYN-2025-01295.,1
+SYN-2025-01296,2025-10-11,literature,other,GB,34,F,recovering,serious,0,Synthetic narrative for SYN-2025-01296.,5
+SYN-2025-01297,2025-01-22,spontaneous,other,BR,62,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01297.,6
+SYN-2025-01298,2025-05-02,spontaneous,HCP,JP,46,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01298.,6
+SYN-2025-01299,2025-11-02,literature,consumer,DE,14,F,unknown,serious,0,Synthetic narrative for SYN-2025-01299.,5
+SYN-2025-01300,2025-08-18,study,HCP,BR,62,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01300.,4
+SYN-2025-01301,2025-11-20,spontaneous,consumer,DE,,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01301.,2
+SYN-2025-01302,2025-06-25,spontaneous,HCP,DE,46,F,recovered,serious,0,Synthetic narrative for SYN-2025-01302.,4
+SYN-2025-01303,2025-08-14,literature,other,GB,43,F,recovered,serious,0,Synthetic narrative for SYN-2025-01303.,5
+SYN-2025-01304,2025-03-12,study,HCP,IN,33,F,not recovered,serious,1,Synthetic narrative for SYN-2025-01304.,2
+SYN-2025-01305,2025-11-21,spontaneous,other,DE,73,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01305.,6
+SYN-2025-01306,2025-06-10,literature,other,IN,59,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01306.,1
+SYN-2025-01307,2025-11-23,literature,consumer,DE,62,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01307.,3
+SYN-2025-01308,2025-06-02,literature,HCP,DE,76,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01308.,6
+SYN-2025-01309,2025-05-14,literature,other,BR,5,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01309.,2
+SYN-2025-01310,2025-02-12,study,HCP,FR,6,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01310.,5
+SYN-2025-01311,2025-09-03,literature,HCP,,89,M,not recovered,serious,0,Synthetic narrative for SYN-2025-01311.,3
+SYN-2025-01312,2025-06-17,literature,consumer,JP,,M,fatal,serious,0,Synthetic narrative for SYN-2025-01312.,3
+SYN-2025-01313,2025-10-29,study,other,DE,50,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01313.,3
+SYN-2025-01314,2025-09-30,study,HCP,GB,89,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01314.,2
+SYN-2025-01315,2025-11-01,study,other,GB,68,F,fatal,serious,1,Synthetic narrative for SYN-2025-01315.,5
+SYN-2025-01316,2025-09-09,study,other,IN,77,M,recovered,serious,0,Synthetic narrative for SYN-2025-01316.,2
+SYN-2025-01317,2025-03-12,spontaneous,consumer,IN,44,F,fatal,serious,0,Synthetic narrative for SYN-2025-01317.,3
+SYN-2025-01318,2025-09-25,literature,consumer,GB,70,M,recovered,serious,1,Synthetic narrative for SYN-2025-01318.,1
+SYN-2025-01319,2025-02-23,study,consumer,FR,76,M,recovered,serious,0,Synthetic narrative for SYN-2025-01319.,2
+SYN-2025-01320,2025-08-26,spontaneous,other,JP,17,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01320.,5
+SYN-2025-01321,2025-11-27,study,HCP,JP,69,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01321.,5
+SYN-2025-01322,2025-03-11,study,other,FR,28,F,unknown,serious,0,Synthetic narrative for SYN-2025-01322.,4
+SYN-2025-01323,2025-10-18,study,HCP,JP,44,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01323.,4
+SYN-2025-01324,2025-05-30,literature,consumer,US,76,F,recovered,serious,0,Synthetic narrative for SYN-2025-01324.,5
+SYN-2025-01325,2025-05-07,study,HCP,FR,64,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01325.,4
+SYN-2025-01326,2025-11-01,spontaneous,consumer,US,68,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01326.,4
+SYN-2025-01327,2025-07-31,literature,other,US,44,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01327.,4
+SYN-2025-01328,2025-03-05,literature,HCP,IN,35,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01328.,4
+SYN-2025-01329,2025-03-10,study,other,US,77,F,recovering,serious,0,Synthetic narrative for SYN-2025-01329.,2
+SYN-2025-01330,2025-10-19,study,consumer,GB,36,F,unknown,serious,0,Synthetic narrative for SYN-2025-01330.,3
+SYN-2025-01331,2025-03-05,study,other,IN,15,F,unknown,serious,0,Synthetic narrative for SYN-2025-01331.,3
+SYN-2025-01332,2025-09-17,study,HCP,JP,31,M,recovered,serious,0,Synthetic narrative for SYN-2025-01332.,4
+SYN-2025-01333,2025-11-06,study,other,GB,55,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01333.,2
+SYN-2025-01334,2025-03-10,spontaneous,other,GB,23,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01334.,1
+SYN-2025-01335,2025-07-02,spontaneous,HCP,IN,92,F,not recovered,serious,0,Synthetic narrative for SYN-2025-01335.,6
+SYN-2025-01336,2025-10-10,literature,HCP,JP,20,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01336.,3
+SYN-2025-01337,2025-10-28,study,consumer,US,25,M,recovered,serious,0,Synthetic narrative for SYN-2025-01337.,3
+SYN-2025-01338,2025-03-30,spontaneous,HCP,DE,50,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01338.,1
+SYN-2025-01339,2025-09-01,spontaneous,HCP,IN,78,F,recovered,serious,0,Synthetic narrative for SYN-2025-01339.,2
+SYN-2025-01340,2025-10-06,literature,HCP,IN,14,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01340.,2
+SYN-2025-01341,2025-01-07,spontaneous,other,FR,23,M,recovered,serious,0,Synthetic narrative for SYN-2025-01341.,1
+SYN-2025-01342,2025-02-08,study,consumer,JP,54,M,fatal,serious,1,Synthetic narrative for SYN-2025-01342.,4
+SYN-2025-01343,2025-03-16,literature,HCP,IN,84,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01343.,1
+SYN-2025-01344,2025-03-14,literature,consumer,US,50,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01344.,2
+SYN-2025-01345,2025-07-29,study,HCP,DE,46,F,recovering,serious,1,Synthetic narrative for SYN-2025-01345.,5
+SYN-2025-01346,2025-06-13,study,consumer,,79,F,unknown,serious,0,Synthetic narrative for SYN-2025-01346.,3
+SYN-2025-01347,2025-08-22,spontaneous,other,IN,75,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01347.,4
+SYN-2025-01348,2025-08-12,study,HCP,FR,79,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01348.,2
+SYN-2025-01349,2025-10-04,spontaneous,other,US,17,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01349.,5
+SYN-2025-01350,2025-05-21,spontaneous,HCP,US,64,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01350.,1
+SYN-2025-01351,2025-04-17,literature,other,JP,53,F,recovered,serious,0,Synthetic narrative for SYN-2025-01351.,2
+SYN-2025-01352,2025-03-04,spontaneous,consumer,BR,82,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01352.,2
+SYN-2025-01353,2025-08-22,study,consumer,JP,81,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01353.,4
+SYN-2025-01354,2025-08-06,spontaneous,other,GB,77,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01354.,6
+SYN-2025-01355,2025-03-02,spontaneous,consumer,IN,86,F,recovered,serious,0,Synthetic narrative for SYN-2025-01355.,6
+SYN-2025-01356,2025-02-05,literature,HCP,FR,43,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01356.,5
+SYN-2025-01357,2025-10-25,spontaneous,HCP,IN,72,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01357.,3
+SYN-2025-01358,2025-09-17,study,consumer,IN,21,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01358.,2
+SYN-2025-01359,2025-02-05,study,HCP,FR,41,M,recovered,serious,1,Synthetic narrative for SYN-2025-01359.,2
+SYN-2025-01360,2025-10-14,study,HCP,GB,,F,unknown,serious,0,Synthetic narrative for SYN-2025-01360.,3
+SYN-2025-01361,2025-01-13,literature,HCP,IN,13,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01361.,2
+SYN-2025-01362,2025-06-29,study,other,DE,3,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01362.,6
+SYN-2025-01363,2025-04-25,study,HCP,US,58,F,fatal,serious,1,Synthetic narrative for SYN-2025-01363.,2
+SYN-2025-01364,2025-06-08,literature,HCP,FR,54,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01364.,2
+SYN-2025-01365,2025-03-06,study,consumer,GB,55,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01365.,3
+SYN-2025-01366,2025-08-15,study,consumer,FR,61,M,recovered,serious,0,Synthetic narrative for SYN-2025-01366.,6
+SYN-2025-01367,2025-09-14,literature,consumer,GB,28,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01367.,1
+SYN-2025-01368,2025-07-13,study,consumer,GB,34,F,recovered,serious,0,Synthetic narrative for SYN-2025-01368.,2
+SYN-2025-01369,2025-05-25,study,other,FR,27,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01369.,5
+SYN-2025-01370,2025-01-02,study,consumer,BR,66,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01370.,6
+SYN-2025-01371,2025-07-27,spontaneous,HCP,US,13,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01371.,3
+SYN-2025-01372,2025-05-23,literature,HCP,DE,80,F,recovered,serious,0,Synthetic narrative for SYN-2025-01372.,1
+SYN-2025-01373,2025-01-28,study,consumer,BR,77,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01373.,1
+SYN-2025-01374,2025-02-24,literature,HCP,GB,15,F,recovering,serious,0,Synthetic narrative for SYN-2025-01374.,2
+SYN-2025-01375,2025-09-26,spontaneous,HCP,FR,45,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01375.,3
+SYN-2025-01376,2025-03-03,literature,other,JP,2,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01376.,2
+SYN-2025-01377,2025-04-27,study,other,IN,80,F,recovered,serious,0,Synthetic narrative for SYN-2025-01377.,2
+SYN-2025-01378,2025-05-09,spontaneous,HCP,FR,55,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01378.,1
+SYN-2025-01379,2025-01-08,study,HCP,IN,23,F,fatal,serious,0,Synthetic narrative for SYN-2025-01379.,6
+SYN-2025-01380,2025-07-16,literature,consumer,JP,62,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01380.,4
+SYN-2025-01381,2025-08-12,literature,other,JP,20,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01381.,3
+SYN-2025-01382,2025-06-02,spontaneous,HCP,DE,7,F,unknown,serious,0,Synthetic narrative for SYN-2025-01382.,2
+SYN-2025-01383,2025-04-23,study,HCP,GB,3,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01383.,2
+SYN-2025-01384,2025-07-08,literature,other,,,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01384.,2
+SYN-2025-01385,2025-01-02,literature,consumer,DE,21,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01385.,5
+SYN-2025-01386,2025-06-13,spontaneous,HCP,BR,11,F,unknown,serious,0,Synthetic narrative for SYN-2025-01386.,4
+SYN-2025-01387,2025-09-17,study,HCP,GB,87,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01387.,2
+SYN-2025-01388,2025-03-20,literature,consumer,FR,61,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01388.,2
+SYN-2025-01389,2025-08-15,literature,consumer,GB,35,F,recovering,serious,0,Synthetic narrative for SYN-2025-01389.,5
+SYN-2025-01390,2025-06-07,literature,other,GB,43,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01390.,6
+SYN-2025-01391,2025-09-28,study,consumer,IN,59,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01391.,4
+SYN-2025-01392,2025-08-17,spontaneous,other,US,45,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01392.,6
+SYN-2025-01393,2025-11-06,spontaneous,consumer,JP,90,M,recovering,serious,0,Synthetic narrative for SYN-2025-01393.,3
+SYN-2025-01394,2025-07-09,study,other,GB,20,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01394.,2
+SYN-2025-01395,2025-08-19,study,other,JP,43,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01395.,4
+SYN-2025-01396,2025-11-01,study,other,GB,5,M,fatal,serious,1,Synthetic narrative for SYN-2025-01396.,5
+SYN-2025-01397,2025-04-03,literature,HCP,IN,11,F,recovering,serious,0,Synthetic narrative for SYN-2025-01397.,3
+SYN-2025-01398,2025-01-30,literature,consumer,GB,72,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01398.,5
+SYN-2025-01399,2025-08-06,spontaneous,HCP,JP,54,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01399.,1
+SYN-2025-01400,2025-10-07,spontaneous,HCP,GB,12,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01400.,2
+SYN-2025-01401,2025-01-06,literature,HCP,DE,37,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01401.,5
+SYN-2025-01402,2025-01-03,literature,consumer,IN,22,F,recovered,serious,0,Synthetic narrative for SYN-2025-01402.,5
+SYN-2025-01403,2025-03-07,study,HCP,US,75,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01403.,4
+SYN-2025-01404,2025-01-25,literature,other,FR,59,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01404.,6
+SYN-2025-01405,2025-03-27,literature,consumer,BR,82,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01405.,1
+SYN-2025-01406,2025-10-07,literature,consumer,GB,4,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01406.,1
+SYN-2025-01407,2025-02-22,spontaneous,consumer,GB,40,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01407.,5
+SYN-2025-01408,2025-10-05,spontaneous,consumer,US,33,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01408.,2
+SYN-2025-01409,2025-07-03,literature,consumer,GB,9,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01409.,5
+SYN-2025-01410,2025-06-18,study,other,GB,73,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01410.,6
+SYN-2025-01411,2025-05-07,study,HCP,DE,74,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01411.,1
+SYN-2025-01412,2025-02-16,study,consumer,DE,80,M,not recovered,serious,0,Synthetic narrative for SYN-2025-01412.,1
+SYN-2025-01413,2025-08-24,spontaneous,consumer,US,78,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01413.,6
+SYN-2025-01414,2025-06-25,literature,HCP,JP,31,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01414.,4
+SYN-2025-01415,2025-07-25,literature,HCP,JP,67,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01415.,3
+SYN-2025-01416,2025-01-14,spontaneous,HCP,BR,77,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01416.,6
+SYN-2025-01417,2025-04-08,literature,consumer,IN,42,M,recovering,serious,0,Synthetic narrative for SYN-2025-01417.,3
+SYN-2025-01418,2025-09-22,literature,other,JP,34,M,recovering,serious,1,Synthetic narrative for SYN-2025-01418.,2
+SYN-2025-01419,2025-01-04,study,HCP,US,32,M,fatal,serious,1,Synthetic narrative for SYN-2025-01419.,5
+SYN-2025-01420,2025-03-26,study,consumer,JP,66,F,fatal,serious,1,Synthetic narrative for SYN-2025-01420.,6
+SYN-2025-01421,2025-09-02,literature,consumer,US,86,M,recovering,serious,0,Synthetic narrative for SYN-2025-01421.,3
+SYN-2025-01422,2025-03-28,spontaneous,other,US,47,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01422.,2
+SYN-2025-01423,2025-10-10,study,HCP,IN,23,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01423.,2
+SYN-2025-01424,2025-10-19,study,other,FR,52,M,recovered,serious,0,Synthetic narrative for SYN-2025-01424.,6
+SYN-2025-01425,2025-01-27,literature,other,IN,4,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01425.,5
+SYN-2025-01426,2025-11-14,spontaneous,other,US,50,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01426.,6
+SYN-2025-01427,2025-09-28,study,other,FR,9,F,fatal,serious,1,Synthetic narrative for SYN-2025-01427.,4
+SYN-2025-01428,2025-01-06,literature,consumer,IN,58,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01428.,6
+SYN-2025-01429,2025-02-26,study,other,DE,38,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01429.,4
+SYN-2025-01430,2025-02-20,study,HCP,FR,24,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01430.,4
+SYN-2025-01431,2025-08-04,literature,other,DE,25,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01431.,3
+SYN-2025-01432,2025-09-19,literature,other,BR,74,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01432.,2
+SYN-2025-01433,2025-03-28,literature,HCP,GB,65,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01433.,2
+SYN-2025-01434,2025-06-21,spontaneous,HCP,DE,39,F,not recovered,serious,0,Synthetic narrative for SYN-2025-01434.,6
+SYN-2025-01435,2025-05-17,literature,HCP,BR,45,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01435.,4
+SYN-2025-01436,2025-07-20,spontaneous,other,GB,30,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01436.,5
+SYN-2025-01437,2025-09-08,literature,other,BR,35,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01437.,2
+SYN-2025-01438,2025-08-20,literature,HCP,JP,51,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01438.,4
+SYN-2025-01439,2025-07-10,literature,other,US,75,M,recovered,serious,0,Synthetic narrative for SYN-2025-01439.,1
+SYN-2025-01440,2025-05-01,spontaneous,other,US,58,F,unknown,serious,0,Synthetic narrative for SYN-2025-01440.,4
+SYN-2025-01441,2025-01-12,literature,other,JP,37,M,fatal,serious,1,Synthetic narrative for SYN-2025-01441.,5
+SYN-2025-01442,2025-07-18,study,HCP,JP,67,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01442.,4
+SYN-2025-01443,2025-06-15,spontaneous,consumer,JP,73,F,not recovered,serious,1,Synthetic narrative for SYN-2025-01443.,6
+SYN-2025-01444,2025-07-25,spontaneous,other,BR,24,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01444.,6
+SYN-2025-01445,2025-06-15,study,consumer,GB,41,F,unknown,serious,0,Synthetic narrative for SYN-2025-01445.,2
+SYN-2025-01446,2025-11-24,study,other,FR,59,M,recovered,serious,0,Synthetic narrative for SYN-2025-01446.,4
+SYN-2025-01447,2025-01-02,literature,HCP,BR,67,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01447.,6
+SYN-2025-01448,2025-03-17,spontaneous,consumer,FR,66,M,not recovered,serious,0,Synthetic narrative for SYN-2025-01448.,4
+SYN-2025-01449,2025-02-22,study,other,US,85,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01449.,3
+SYN-2025-01450,2025-01-24,literature,other,DE,7,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01450.,1
+SYN-2025-01451,2025-11-19,literature,HCP,FR,21,M,fatal,serious,0,Synthetic narrative for SYN-2025-01451.,5
+SYN-2025-01452,2025-01-16,literature,other,US,84,F,recovering,serious,0,Synthetic narrative for SYN-2025-01452.,6
+SYN-2025-01453,2025-02-26,spontaneous,HCP,BR,17,,recovering,serious,1,Synthetic narrative for SYN-2025-01453.,1
+SYN-2025-01454,2025-06-16,literature,other,JP,64,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01454.,1
+SYN-2025-01455,2025-03-25,spontaneous,HCP,US,60,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01455.,2
+SYN-2025-01456,2025-01-31,spontaneous,consumer,US,50,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01456.,2
+SYN-2025-01457,2025-07-01,study,other,GB,58,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01457.,3
+SYN-2025-01458,2025-05-20,literature,consumer,US,68,F,not recovered,serious,0,Synthetic narrative for SYN-2025-01458.,3
+SYN-2025-01459,2025-11-06,literature,other,US,19,M,fatal,serious,1,Synthetic narrative for SYN-2025-01459.,3
+SYN-2025-01460,2025-02-07,study,other,JP,21,M,recovered,serious,0,Synthetic narrative for SYN-2025-01460.,2
+SYN-2025-01461,2025-06-04,literature,other,GB,33,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01461.,3
+SYN-2025-01462,2025-02-13,spontaneous,consumer,DE,8,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01462.,4
+SYN-2025-01463,2025-04-27,spontaneous,HCP,BR,75,F,recovered,serious,0,Synthetic narrative for SYN-2025-01463.,3
+SYN-2025-01464,2025-03-11,study,HCP,IN,68,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01464.,2
+SYN-2025-01465,2025-10-19,study,other,FR,18,M,unknown,serious,0,Synthetic narrative for SYN-2025-01465.,6
+SYN-2025-01466,2025-07-29,study,other,JP,39,M,recovering,serious,1,Synthetic narrative for SYN-2025-01466.,3
+SYN-2025-01467,2025-02-07,spontaneous,consumer,FR,65,M,recovered,serious,0,Synthetic narrative for SYN-2025-01467.,6
+SYN-2025-01468,2025-01-24,study,other,JP,11,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01468.,5
+SYN-2025-01469,2025-08-24,literature,consumer,GB,59,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01469.,5
+SYN-2025-01470,2025-09-10,spontaneous,consumer,IN,2,F,fatal,non-serious,0,Synthetic narrative for SYN-2025-01470.,4
+SYN-2025-01471,2025-02-06,literature,HCP,FR,90,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01471.,6
+SYN-2025-01472,2025-04-09,spontaneous,consumer,DE,71,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01472.,6
+SYN-2025-01473,2025-07-07,study,consumer,GB,62,M,recovered,serious,0,Synthetic narrative for SYN-2025-01473.,1
+SYN-2025-01474,2025-06-13,study,other,US,24,M,not recovered,serious,1,Synthetic narrative for SYN-2025-01474.,5
+SYN-2025-01475,2025-09-21,study,other,IN,86,,recovered,serious,0,Synthetic narrative for SYN-2025-01475.,5
+SYN-2025-01476,2025-02-16,spontaneous,consumer,JP,55,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01476.,2
+SYN-2025-01477,2025-09-07,spontaneous,other,US,7,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01477.,5
+SYN-2025-01478,2025-11-19,spontaneous,consumer,FR,14,M,recovered,serious,0,Synthetic narrative for SYN-2025-01478.,3
+SYN-2025-01479,2025-02-27,study,other,US,20,M,unknown,serious,0,Synthetic narrative for SYN-2025-01479.,3
+SYN-2025-01480,2025-05-23,study,other,GB,19,M,fatal,serious,0,Synthetic narrative for SYN-2025-01480.,1
+SYN-2025-01481,2025-05-05,literature,consumer,US,,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01481.,2
+SYN-2025-01482,2025-07-06,study,other,DE,4,M,recovered,serious,0,Synthetic narrative for SYN-2025-01482.,3
+SYN-2025-01483,2025-06-19,literature,HCP,DE,7,M,recovered,serious,0,Synthetic narrative for SYN-2025-01483.,6
+SYN-2025-01484,2025-03-26,literature,consumer,US,90,M,fatal,serious,1,Synthetic narrative for SYN-2025-01484.,4
+SYN-2025-01485,2025-07-20,spontaneous,consumer,DE,65,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01485.,6
+SYN-2025-01486,2025-11-19,study,other,DE,90,F,recovered,serious,0,Synthetic narrative for SYN-2025-01486.,3
+SYN-2025-01487,2025-06-28,literature,consumer,FR,22,M,not recovered,serious,0,Synthetic narrative for SYN-2025-01487.,5
+SYN-2025-01488,2025-07-14,spontaneous,consumer,BR,56,M,recovered,serious,0,Synthetic narrative for SYN-2025-01488.,4
+SYN-2025-01489,2025-01-09,study,consumer,IN,11,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01489.,2
+SYN-2025-01490,2025-04-28,literature,consumer,IN,46,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01490.,5
+SYN-2025-01491,2025-02-08,literature,HCP,JP,50,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01491.,6
+SYN-2025-01492,2025-06-13,study,HCP,GB,84,F,recovered,serious,0,Synthetic narrative for SYN-2025-01492.,4
+SYN-2025-01493,2025-06-15,spontaneous,consumer,JP,61,M,recovered,serious,0,Synthetic narrative for SYN-2025-01493.,2
+SYN-2025-01494,2025-03-25,spontaneous,HCP,JP,92,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01494.,2
+SYN-2025-01495,2025-07-27,spontaneous,consumer,US,22,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01495.,4
+SYN-2025-01496,2025-03-26,spontaneous,other,BR,45,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01496.,1
+SYN-2025-01497,2025-04-04,spontaneous,consumer,BR,26,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01497.,2
+SYN-2025-01498,2025-03-12,study,other,US,79,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01498.,6
+SYN-2025-01499,2025-02-13,literature,HCP,FR,43,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01499.,5
+SYN-2025-01500,2025-10-10,literature,HCP,US,88,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01500.,2
+SYN-2025-01501,2025-02-08,literature,consumer,JP,63,M,unknown,serious,0,Synthetic narrative for SYN-2025-01501.,4
+SYN-2025-01502,2025-06-21,spontaneous,other,DE,12,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01502.,6
+SYN-2025-01503,2025-01-28,literature,consumer,BR,23,F,fatal,serious,0,Synthetic narrative for SYN-2025-01503.,4
+SYN-2025-01504,2025-03-23,study,other,DE,83,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01504.,3
+SYN-2025-01505,2025-10-21,spontaneous,HCP,BR,29,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01505.,6
+SYN-2025-01506,2025-02-09,literature,HCP,GB,38,M,not recovered,serious,1,Synthetic narrative for SYN-2025-01506.,2
+SYN-2025-01507,2025-07-15,study,other,GB,85,M,recovering,serious,0,Synthetic narrative for SYN-2025-01507.,6
+SYN-2025-01508,2025-01-09,study,other,US,19,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01508.,5
+SYN-2025-01509,2025-06-03,literature,other,BR,91,F,recovered,serious,0,Synthetic narrative for SYN-2025-01509.,1
+SYN-2025-01510,2025-01-30,spontaneous,consumer,JP,11,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01510.,6
+SYN-2025-01511,2025-06-06,literature,consumer,IN,88,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01511.,5
+SYN-2025-01512,2025-05-18,spontaneous,HCP,GB,81,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01512.,2
+SYN-2025-01513,2025-01-26,literature,consumer,US,2,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01513.,4
+SYN-2025-01514,2025-06-19,literature,consumer,DE,14,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01514.,3
+SYN-2025-01515,2025-01-03,literature,other,GB,18,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01515.,6
+SYN-2025-01516,2025-08-01,literature,consumer,DE,10,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01516.,3
+SYN-2025-01517,2025-04-14,literature,consumer,GB,7,M,not recovered,serious,0,Synthetic narrative for SYN-2025-01517.,4
+SYN-2025-01518,2025-03-20,spontaneous,other,BR,70,M,fatal,serious,1,Synthetic narrative for SYN-2025-01518.,1
+SYN-2025-01519,2025-11-23,study,consumer,US,36,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01519.,2
+SYN-2025-01520,2025-04-18,literature,HCP,FR,28,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01520.,4
+SYN-2025-01521,2025-01-08,study,HCP,DE,76,M,recovering,serious,0,Synthetic narrative for SYN-2025-01521.,2
+SYN-2025-01522,2025-04-30,study,HCP,FR,26,F,recovering,serious,0,Synthetic narrative for SYN-2025-01522.,2
+SYN-2025-01523,2025-02-28,study,other,JP,22,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01523.,1
+SYN-2025-01524,2025-09-21,study,HCP,US,56,,recovered,non-serious,0,Synthetic narrative for SYN-2025-01524.,6
+SYN-2025-01525,2025-08-24,literature,HCP,JP,2,F,recovered,serious,0,Synthetic narrative for SYN-2025-01525.,4
+SYN-2025-01526,2025-02-17,literature,consumer,BR,41,F,not recovered,serious,1,Synthetic narrative for SYN-2025-01526.,5
+SYN-2025-01527,2025-03-19,literature,consumer,GB,36,F,recovered,serious,0,Synthetic narrative for SYN-2025-01527.,1
+SYN-2025-01528,2025-09-12,study,other,BR,89,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01528.,4
+SYN-2025-01529,2025-02-03,study,other,DE,49,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01529.,2
+SYN-2025-01530,2025-05-15,spontaneous,other,FR,53,M,fatal,serious,0,Synthetic narrative for SYN-2025-01530.,2
+SYN-2025-01531,2025-11-20,study,other,GB,71,F,recovered,serious,0,Synthetic narrative for SYN-2025-01531.,6
+SYN-2025-01532,2025-03-02,spontaneous,other,BR,20,F,recovering,serious,0,Synthetic narrative for SYN-2025-01532.,5
+SYN-2025-01533,2025-06-05,literature,consumer,DE,60,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01533.,5
+SYN-2025-01534,2025-07-01,study,HCP,IN,43,F,not recovered,serious,0,Synthetic narrative for SYN-2025-01534.,3
+SYN-2025-01535,2025-09-22,study,other,US,15,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01535.,3
+SYN-2025-01536,2025-01-27,literature,HCP,US,53,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01536.,1
+SYN-2025-01537,2025-01-20,spontaneous,HCP,US,83,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01537.,6
+SYN-2025-01538,2025-09-20,literature,HCP,GB,31,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01538.,6
+SYN-2025-01539,2025-02-03,literature,other,JP,28,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01539.,3
+SYN-2025-01540,2025-08-20,study,consumer,US,15,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01540.,5
+SYN-2025-01541,2025-10-14,spontaneous,HCP,US,40,M,unknown,serious,0,Synthetic narrative for SYN-2025-01541.,4
+SYN-2025-01542,2025-10-26,spontaneous,consumer,DE,51,F,recovering,serious,0,Synthetic narrative for SYN-2025-01542.,6
+SYN-2025-01543,2025-10-06,study,other,IN,56,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01543.,4
+SYN-2025-01544,2025-03-24,study,consumer,IN,31,F,recovering,serious,0,Synthetic narrative for SYN-2025-01544.,3
+SYN-2025-01545,2025-01-14,study,consumer,DE,87,M,fatal,non-serious,0,Synthetic narrative for SYN-2025-01545.,2
+SYN-2025-01546,2025-11-27,literature,consumer,FR,60,M,unknown,serious,0,Synthetic narrative for SYN-2025-01546.,5
+SYN-2025-01547,2025-07-21,spontaneous,HCP,US,89,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01547.,3
+SYN-2025-01548,2025-10-11,spontaneous,HCP,FR,59,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01548.,3
+SYN-2025-01549,2025-07-26,spontaneous,consumer,IN,60,F,recovered,serious,0,Synthetic narrative for SYN-2025-01549.,4
+SYN-2025-01550,2025-02-26,spontaneous,HCP,BR,76,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01550.,6
+SYN-2025-01551,2025-10-26,literature,HCP,DE,79,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01551.,1
+SYN-2025-01552,2025-02-02,literature,other,FR,63,M,unknown,non-serious,0,Synthetic narrative for SYN-2025-01552.,2
+SYN-2025-01553,2025-05-04,study,HCP,DE,89,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01553.,3
+SYN-2025-01554,2025-09-22,study,HCP,DE,3,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01554.,3
+SYN-2025-01555,2025-08-11,study,HCP,IN,14,F,not recovered,serious,0,Synthetic narrative for SYN-2025-01555.,2
+SYN-2025-01556,2025-05-09,literature,other,IN,72,F,recovered,serious,1,Synthetic narrative for SYN-2025-01556.,1
+SYN-2025-01557,2025-08-21,spontaneous,consumer,GB,76,M,not recovered,non-serious,0,Synthetic narrative for SYN-2025-01557.,2
+SYN-2025-01558,2025-07-26,study,consumer,GB,44,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01558.,6
+SYN-2025-01559,2025-03-28,spontaneous,consumer,FR,63,M,not recovered,serious,0,Synthetic narrative for SYN-2025-01559.,1
+SYN-2025-01560,2025-02-18,spontaneous,HCP,DE,6,M,recovered,serious,0,Synthetic narrative for SYN-2025-01560.,3
+SYN-2025-01561,2025-02-08,spontaneous,other,IN,26,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01561.,6
+SYN-2025-01562,2025-09-22,study,other,DE,44,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01562.,6
+SYN-2025-01563,2025-04-21,literature,consumer,,2,M,recovered,serious,0,Synthetic narrative for SYN-2025-01563.,3
+SYN-2025-01564,2025-05-07,spontaneous,consumer,JP,75,F,unknown,serious,0,Synthetic narrative for SYN-2025-01564.,2
+SYN-2025-01565,2025-04-01,literature,consumer,US,49,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01565.,6
+SYN-2025-01566,2025-07-09,spontaneous,consumer,FR,36,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01566.,4
+SYN-2025-01567,2025-04-17,study,other,BR,45,M,recovered,serious,0,Synthetic narrative for SYN-2025-01567.,2
+SYN-2025-01568,2025-06-02,study,consumer,US,82,M,fatal,serious,0,Synthetic narrative for SYN-2025-01568.,3
+SYN-2025-01569,2025-05-07,study,HCP,DE,74,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01569.,5
+SYN-2025-01570,2025-09-14,spontaneous,other,FR,13,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01570.,2
+SYN-2025-01571,2025-08-31,spontaneous,HCP,DE,70,,recovered,non-serious,0,Synthetic narrative for SYN-2025-01571.,4
+SYN-2025-01572,2025-03-13,spontaneous,consumer,FR,27,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01572.,4
+SYN-2025-01573,2025-11-25,study,HCP,FR,91,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01573.,3
+SYN-2025-01574,2025-11-03,study,other,DE,3,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01574.,4
+SYN-2025-01575,2025-02-10,literature,other,FR,13,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01575.,4
+SYN-2025-01576,2025-02-26,study,HCP,IN,53,M,recovered,serious,0,Synthetic narrative for SYN-2025-01576.,5
+SYN-2025-01577,2025-04-26,literature,consumer,JP,28,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01577.,5
+SYN-2025-01578,2025-10-16,literature,consumer,BR,29,M,unknown,serious,0,Synthetic narrative for SYN-2025-01578.,1
+SYN-2025-01579,2025-01-13,spontaneous,HCP,BR,73,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01579.,4
+SYN-2025-01580,2025-01-17,spontaneous,HCP,GB,27,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01580.,5
+SYN-2025-01581,2025-04-18,study,other,IN,64,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01581.,2
+SYN-2025-01582,2025-02-10,literature,HCP,US,19,M,recovered,serious,0,Synthetic narrative for SYN-2025-01582.,5
+SYN-2025-01583,2025-03-24,study,consumer,DE,19,F,fatal,serious,1,Synthetic narrative for SYN-2025-01583.,6
+SYN-2025-01584,2025-01-20,study,consumer,US,33,M,fatal,serious,1,Synthetic narrative for SYN-2025-01584.,1
+SYN-2025-01585,2025-11-02,literature,consumer,DE,,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01585.,2
+SYN-2025-01586,2025-07-06,study,other,JP,80,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01586.,5
+SYN-2025-01587,2025-07-19,spontaneous,HCP,DE,15,F,recovered,serious,0,Synthetic narrative for SYN-2025-01587.,4
+SYN-2025-01588,2025-03-16,study,consumer,FR,48,M,fatal,serious,1,Synthetic narrative for SYN-2025-01588.,3
+SYN-2025-01589,2025-04-24,literature,HCP,DE,7,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01589.,1
+SYN-2025-01590,2025-07-30,spontaneous,consumer,US,70,M,recovered,serious,0,Synthetic narrative for SYN-2025-01590.,1
+SYN-2025-01591,2025-03-24,study,HCP,DE,3,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01591.,4
+SYN-2025-01592,2025-04-09,spontaneous,consumer,IN,6,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01592.,4
+SYN-2025-01593,2025-07-10,literature,HCP,DE,58,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01593.,2
+SYN-2025-01594,2025-11-24,spontaneous,other,GB,61,M,recovering,non-serious,0,Synthetic narrative for SYN-2025-01594.,1
+SYN-2025-01595,2025-11-15,literature,HCP,GB,67,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01595.,6
+SYN-2025-01596,2025-10-12,spontaneous,HCP,IN,84,M,recovered,serious,0,Synthetic narrative for SYN-2025-01596.,1
+SYN-2025-01597,2025-04-27,spontaneous,HCP,GB,86,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01597.,3
+SYN-2025-01598,2025-10-22,literature,consumer,BR,75,F,unknown,non-serious,0,Synthetic narrative for SYN-2025-01598.,6
+SYN-2025-01599,2025-10-22,study,HCP,JP,40,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-01599.,2
+SYN-2025-01600,2025-01-25,literature,consumer,FR,7,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-01600.,4
+SYN-2025-D0001,2025-09-30,study,other,US,11,F,unknown,serious,0,Synthetic narrative for SYN-2025-00812.,3
+SYN-2025-D0002,2025-07-22,literature,consumer,,13,F,fatal,serious,1,Synthetic narrative for SYN-2025-00454.,6
+SYN-2025-D0003,2025-01-09,study,HCP,GB,76,,recovering,non-serious,0,Synthetic narrative for SYN-2025-00259.,6
+SYN-2025-D0004,2025-09-12,study,other,JP,29,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00727.,4
+SYN-2025-D0005,2025-08-20,study,consumer,US,15,F,recovering,non-serious,0,Synthetic narrative for SYN-2025-01540.,5
+SYN-2025-D0006,2025-09-10,literature,consumer,JP,91,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00068.,5
+SYN-2025-D0007,2025-02-16,study,other,FR,32,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00442.,2
+SYN-2025-D0008,2025-05-27,study,HCP,DE,59,M,recovered,non-serious,0,Synthetic narrative for SYN-2025-00249.,5
+SYN-2025-D0009,2025-09-05,literature,consumer,DE,32,M,recovering,serious,0,Synthetic narrative for SYN-2025-00473.,5
+SYN-2025-D0010,2025-02-24,spontaneous,other,BR,42,F,recovering,serious,0,Synthetic narrative for SYN-2025-01201.,6
+SYN-2025-D0011,2025-03-21,literature,consumer,IN,75,F,recovered,non-serious,0,Synthetic narrative for SYN-2025-00322.,5
+SYN-2025-D0012,2025-02-03,literature,other,IN,73,M,fatal,non-serious,0,Synthetic narrative for SYN-2025-01025.,3
+SYN-2025-D0013,2025-04-09,spontaneous,other,GB,71,M,recovered,serious,0,Synthetic narrative for SYN-2025-00093.,6
+SYN-2025-D0014,2025-10-11,literature,HCP,DE,13,F,not recovered,non-serious,0,Synthetic narrative for SYN-2025-00619.,2

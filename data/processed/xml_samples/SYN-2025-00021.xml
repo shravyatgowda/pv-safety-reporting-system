@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ichicsr>
+  <safetyreport>
+    <id>SYN-2025-00021</id>
+    <receiptdate>2025-05-20</receiptdate>
+    <serious>non-serious</serious>
+    <primarysourcecountry>BR</primarysourcecountry>
+  </safetyreport>
+  <patient>
+    <age>64</age>
+    <sex>F</sex>
+  </patient>
+  <reaction>
+    <reactionmeddracode>30008</reactionmeddracode>
+  </reaction>
+  <drug>
+    <medicinalproduct>Zentrovir 50mg</medicinalproduct>
+  </drug>
+</ichicsr>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ichicsr>
+  <safetyreport>
+    <id>SYN-2025-00023</id>
+    <receiptdate>2025-03-18</receiptdate>
+    <serious>non-serious</serious>
+    <primarysourcecountry>DE</primarysourcecountry>
+  </safetyreport>
+  <patient>
+    <age>48</age>
+    <sex>M</sex>
+  </patient>
+  <reaction>
+    <reactionmeddracode>30011</reactionmeddracode>
+  </reaction>
+  <drug>
+    <medicinalproduct>Respira-Neb</medicinalproduct>
+  </drug>
+</ichicsr>

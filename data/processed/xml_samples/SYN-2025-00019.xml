@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ichicsr>
+  <safetyreport>
+    <id>SYN-2025-00019</id>
+    <receiptdate>2025-05-14</receiptdate>
+    <serious>serious</serious>
+    <primarysourcecountry>GB</primarysourcecountry>
+  </safetyreport>
+  <patient>
+    <sex>M</sex>
+  </patient>
+  <reaction>
+    <reactionmeddracode>30023</reactionmeddracode>
+  </reaction>
+  <drug>
+    <medicinalproduct>Dermacalm</medicinalproduct>
+  </drug>
+</ichicsr>

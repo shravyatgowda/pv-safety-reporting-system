@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ichicsr>
+  <safetyreport>
+    <id>SYN-2025-00002</id>
+    <receiptdate>2025-04-23</receiptdate>
+    <serious>non-serious</serious>
+    <primarysourcecountry>FR</primarysourcecountry>
+  </safetyreport>
+  <patient>
+    <age>45</age>
+    <sex>F</sex>
+  </patient>
+  <reaction>
+    <reactionmeddracode>30010</reactionmeddracode>
+  </reaction>
+  <drug>
+    <medicinalproduct>Cardiolex 10mg</medicinalproduct>
+  </drug>
+</ichicsr>

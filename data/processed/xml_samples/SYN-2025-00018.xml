@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ichicsr>
+  <safetyreport>
+    <id>SYN-2025-00018</id>
+    <receiptdate>2025-09-18</receiptdate>
+    <serious>serious</serious>
+    <primarysourcecountry>IN</primarysourcecountry>
+  </safetyreport>
+  <patient>
+    <age>74</age>
+    <sex>M</sex>
+  </patient>
+  <reaction>
+    <reactionmeddracode>30005</reactionmeddracode>
+  </reaction>
+  <drug>
+    <medicinalproduct>Infuzol IV</medicinalproduct>
+  </drug>
+</ichicsr>

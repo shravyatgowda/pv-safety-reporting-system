@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ichicsr>
+  <safetyreport>
+    <id>SYN-2025-00009</id>
+    <receiptdate>2025-07-15</receiptdate>
+    <serious>serious</serious>
+    <primarysourcecountry>JP</primarysourcecountry>
+  </safetyreport>
+  <patient>
+    <age>16</age>
+    <sex>F</sex>
+  </patient>
+  <reaction>
+    <reactionmeddracode>30015</reactionmeddracode>
+  </reaction>
+  <drug>
+    <medicinalproduct>Gastrofix 20mg</medicinalproduct>
+  </drug>
+</ichicsr>
